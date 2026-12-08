@@ -77,6 +77,11 @@ to `dex-research`. Results are written to `dex-research.reference`.
 | `13_within_wallet_stability.sql` | query result | Follows each wallet from one 1, 3 or 6 month block to its next active block and counts whether its approval type stayed the same. |
 | `14_windows_by_contract.sql` | `rolling_windows_by_contract` | Trailing 1, 3 and 6 month windows per contract group: V2 routers, V3 routers, Universal Routers, Permit2, SushiSwap. |
 | `15_subset_summary.sql` | query result | Summary of the windows in `14` that lie inside each time subset: the V2, V3 and V4 periods, and before and after EIP-1559. |
+| `16_v1_fetch.sql` | `logs_2018_2020_v1_fetch` | Approval events and Uniswap V1 factory events, 2018-11-01 to 2020-04-30. Scans about 168 GB. |
+| `17_v1_approvals.sql` | `approvals_v1_2018_2026` | Approvals of a token to its own V1 exchange contract, with the same flags as `02`. Scans about 108 GB. |
+| `18_v1_windows.sql` | query result | Trailing 1, 3 and 6 month windows for V1. Until May 2019 most V1 approvals were a fixed 100 million tokens, which the 2^255 rule counts as not unlimited. |
+| `19_v1_amounts_by_period.sql` | query result | V1 wallets by approval amount before, during and after the mid-May 2019 change. |
+| `20_permit2_monthly.sql` | query result | Monthly unlimited share of direct approvals to Permit2. |
 | `03_rolling_windows.sql`, `04_period_splits.sql` | query result | The first 2020 to 2022 pass, before permits were separated. Kept for the record; `10` and `12` replace them. |
 
 Notes:
