@@ -1,0 +1,8 @@
+subset,window_months,v2_routers,v3_routers,permit2,sushiswap
+V2 period,3,94.8,not live,not live,97.3
+"V3 period, before EIP-1559",1,97.5,96.3,not live,97.3
+"Before EIP-1559, all",3,95.2,95.9,not live,97.3
+"After EIP-1559, up to February 2023",3,94.5,98.6,97.7,98.0
+"After EIP-1559, all",3,73.2,64.5,76.5,46.9
+"V3 period, all",3,77.7,74.4,72.4,62.2
+V4 period,3,63.0,39.7,83.4,11.8
