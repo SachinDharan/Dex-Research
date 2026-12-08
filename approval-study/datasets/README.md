@@ -65,6 +65,9 @@ sampled wallets. Smart contracts and wallets with an approval count more than
 | `historical_rolling_windows_by_contract` | contract group + month + window length | The unlimited share for direct approvals of every token, split by the contract approved (`contract_group`). |
 | `historical_rolling_windows_subset_summary` | subset + contract group + window length | The windows above that lie entirely inside a time subset: count, mean, lowest and highest unlimited share. `pct_unlimited_wallet_months` weights each month by its wallets. |
 | `historical_within_wallet_stability` | unit + window length + path + era + previous state + next state | Counts of wallets moving from one approval state to the next between two consecutive active windows (`transitions`). |
+| `historical_rolling_windows_v1` | month + window length | The same trailing windows for Uniswap V1, November 2018 onward. A wallet approves each token's own V1 exchange contract (`contract_group` = `v1_exchange`). Windows after mid 2021 hold fewer than 500 wallets. |
+| `historical_v1_amounts_by_period` | period | V1 wallets by approval amount around mid-May 2019. `pct_fixed_100m` is the share that approved exactly 100 million tokens (1e26 raw units), the most common amount until then; the unlimited rule below counts that amount as not unlimited. |
+| `historical_permit2_monthly` | month | Monthly unlimited share of direct approvals to Permit2, any token, December 2022 to February 2026. |
 
 Columns specific to these tables:
 
