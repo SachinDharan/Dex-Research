@@ -74,6 +74,9 @@ to `dex-research`. Results are written to `dex-research.reference`.
 | `10_unified_rolling_windows.sql` | query result | Trailing 1, 3 and 6 month windows per path. |
 | `11_all_tokens_routers.sql` | `approvals_routers_all_tokens_2020_2026` | The same table for every token, with a token class. Scans about 532 GB. |
 | `12_token_split_windows.sql` | query result | Rolling windows split by approved token. |
+| `13_within_wallet_stability.sql` | query result | Follows each wallet from one 1, 3 or 6 month block to its next active block and counts whether its approval type stayed the same. |
+| `14_windows_by_contract.sql` | `rolling_windows_by_contract` | Trailing 1, 3 and 6 month windows per contract group: V2 routers, V3 routers, Universal Routers, Permit2, SushiSwap. |
+| `15_subset_summary.sql` | query result | Summary of the windows in `14` that lie inside each time subset: the V2, V3 and V4 periods, and before and after EIP-1559. |
 | `03_rolling_windows.sql`, `04_period_splits.sql` | query result | The first 2020 to 2022 pass, before permits were separated. Kept for the record; `10` and `12` replace them. |
 
 Notes:

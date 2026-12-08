@@ -62,6 +62,9 @@ sampled wallets. Smart contracts and wallets with an approval count more than
 | `historical_rolling_windows_by_token` | path + token class + month + window length | The same unlimited share for direct approvals of every token, split by the token approved: USDC, USDT, DAI, WETH, or `other`. |
 | `historical_approvals_by_method` | path + token class + method + year | Approval counts, wallet counts and unlimited share by how the approval happened (see below). |
 | `historical_daily_2023_break` | path + day | Daily unlimited share of direct approvals, all tokens, February to May 2023. The share falls sharply between 21 and 23 March 2023. |
+| `historical_rolling_windows_by_contract` | contract group + month + window length | The unlimited share for direct approvals of every token, split by the contract approved (`contract_group`). |
+| `historical_rolling_windows_subset_summary` | subset + contract group + window length | The windows above that lie entirely inside a time subset: count, mean, lowest and highest unlimited share. `pct_unlimited_wallet_months` weights each month by its wallets. |
+| `historical_within_wallet_stability` | unit + window length + path + era + previous state + next state | Counts of wallets moving from one approval state to the next between two consecutive active windows (`transitions`). |
 
 Columns specific to these tables:
 
@@ -71,6 +74,11 @@ Columns specific to these tables:
 | `window_end`, `window_months` | The window covers the `window_months` calendar months ending with the month of `window_end`. |
 | `method` | `direct_approve`: the wallet itself called `approve()` on the token. `inside_spender_call`: the approval was recorded inside a call to the router, which is how a signed permit is used; many tokens also record an approval here on every transfer, so only USDC and DAI rows read cleanly as permits. `inside_other_contract_call`: recorded inside a call to some other contract. |
 | `pct_unlimited` | An approval is unlimited when its amount is at least 2^255. A wallet counts as unlimited in a window if any of its non-zero approvals there is unlimited. |
+| `contract_group` | `v2_router` (Router01, Router02), `v3_router` (SwapRouter and SwapRouter02; SwapRouter02 also routes V2 pools), `universal_router`, `permit2`, `sushi`. |
+| `subset` | A date range. The month of each event is left out: V3 launch 2021-05-05, EIP-1559 2021-08-05, V4 launch 2025-01-31. The V4 period is a date range, not V4 trades; approvals go to Permit2 for every Uniswap version. Windows with fewer than 500 wallets are dropped. |
+| `unit` | `wallet` pools every token; `wallet_token` compares a wallet only with itself on the same token (USDC, USDT, DAI, WETH). |
+| `prev_state`, `next_state` | `U` = every direct approval in the window was unlimited, `E` = every one was exact, `M` = both. Windows here are fixed calendar blocks, not trailing windows. |
+| `era` | `pre` = both windows end before March 2023, `post` = both start after it, `across` = the rest. |
 
 Only `direct_approve` rows reflect an amount chosen at an approval screen. A
 USDC permit always carries the trade amount and a DAI permit is always
