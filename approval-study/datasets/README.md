@@ -49,6 +49,34 @@ approval counts and ever-unlimited flags (see
 made an exact grant on the Uniswap path and an unlimited grant on Sushi (the
 rare direction of that test).
 
+Historical approvals, May 2020 to February 2026 (`historical_*`): a longer
+series built from Google's public Ethereum dataset in BigQuery, covering every
+wallet that approved a Uniswap or SushiSwap spender, not only the study's
+sampled wallets. Smart contracts and wallets with an approval count more than
+3 standard deviations above the mean are excluded. The queries are in
+`queries/historical_2020_2022/`.
+
+| Table | One row per | Contents |
+|---|---|---|
+| `historical_rolling_windows` | path + month + window length | For USDC, USDT and DAI: the share of wallets whose direct approvals in the trailing 1, 3 or 6 months include an unlimited one (`pct_unlimited_direct`), and the share of wallets that used a signed permit (`pct_wallets_permit`). |
+| `historical_rolling_windows_by_token` | path + token class + month + window length | The same unlimited share for direct approvals of every token, split by the token approved: USDC, USDT, DAI, WETH, or `other`. |
+| `historical_approvals_by_method` | path + token class + method + year | Approval counts, wallet counts and unlimited share by how the approval happened (see below). |
+| `historical_daily_2023_break` | path + day | Daily unlimited share of direct approvals, all tokens, February to May 2023. The share falls sharply between 21 and 23 March 2023. |
+
+Columns specific to these tables:
+
+| Column | Meaning |
+|---|---|
+| `path` | `uniswap` = approvals to the Uniswap routers or to Permit2; `sushi` = approvals to the SushiSwap routers. |
+| `window_end`, `window_months` | The window covers the `window_months` calendar months ending with the month of `window_end`. |
+| `method` | `direct_approve`: the wallet itself called `approve()` on the token. `inside_spender_call`: the approval was recorded inside a call to the router, which is how a signed permit is used; many tokens also record an approval here on every transfer, so only USDC and DAI rows read cleanly as permits. `inside_other_contract_call`: recorded inside a call to some other contract. |
+| `pct_unlimited` | An approval is unlimited when its amount is at least 2^255. A wallet counts as unlimited in a window if any of its non-zero approvals there is unlimited. |
+
+Only `direct_approve` rows reflect an amount chosen at an approval screen. A
+USDC permit always carries the trade amount and a DAI permit is always
+unlimited, so permits are reported separately and never mixed into the
+unlimited share.
+
 ## `raw_events/` — full event history
 
 Every individual on-chain event the study observed, one row per event, with
@@ -69,7 +97,8 @@ and Permit2 events appear individually.
 Approvals are the one event type not exported raw: `analysis/` ships them in
 latest-per-(wallet, token, spender) form, which is what determines a wallet's
 live exposure. The complete approval history exists in the project's BigQuery
-dataset — ask if you need it.
+dataset — ask if you need it. That includes the 2020 to 2026 approval events
+behind the `historical_*` tables (about 350 million rows).
 
 ## Fee columns (identical meaning everywhere)
 
