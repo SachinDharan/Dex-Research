@@ -1,0 +1,216 @@
+{
+ "bytes": 7845,
+ "meta": "a265627a7a72315820656cb66fd56c346c87be7fcbd251be3f632bdf21bd10e60594e114a27f27b67c64736f6c6343000511",
+ "functions": [
+  {
+   "selector": "0x04e5bd65",
+   "offset": 140,
+   "args": "uint256,uint256[],address,address,uint256",
+   "mut": "payable",
+   "names": []
+  },
+  {
+   "selector": "0x74796a67",
+   "offset": 347,
+   "args": "uint256,address,address,address,uint256",
+   "mut": "payable",
+   "names": []
+  },
+  {
+   "selector": "0x79a9ecab",
+   "offset": 444,
+   "args": "uint256,uint256[],address,address,address,uint256",
+   "mut": "payable",
+   "names": []
+  },
+  {
+   "selector": "0x85e9c5bf",
+   "offset": 658,
+   "args": "uint256,uint256[],address,address,uint256,uint256,uint256[],uint256[],bytes,uint256",
+   "mut": "payable",
+   "names": []
+  },
+  {
+   "selector": "0x8948a469",
+   "offset": 1292,
+   "args": "uint256,address[],address,uint256",
+   "mut": "payable",
+   "names": []
+  },
+  {
+   "selector": "0x8d876d38",
+   "offset": 1487,
+   "args": "uint256,uint256[],address,address,uint256",
+   "mut": "payable",
+   "names": []
+  },
+  {
+   "selector": "0xbd5f8572",
+   "offset": 1692,
+   "args": "uint256,uint8,bool",
+   "mut": "payable",
+   "names": []
+  }
+ ],
+ "strings": [
+  [
+   114,
+   "tyjg"
+  ],
+  [
+   3628,
+   "Invalid address"
+  ],
+  [
+   3705,
+   "Invalid address"
+  ],
+  [
+   3800,
+   "Not enough balance"
+  ],
+  [
+   4300,
+   "Invalid address"
+  ],
+  [
+   4371,
+   "Value is zero"
+  ],
+  [
+   4441,
+   "Wrong length of parameters"
+  ],
+  [
+   5470,
+   "Not enough balance"
+  ],
+  [
+   5854,
+   "Invalid address"
+  ],
+  [
+   5931,
+   "Invalid address"
+  ],
+  [
+   6026,
+   "Not enough balance"
+  ],
+  [
+   6508,
+   "SafeMath: subtraction overflow"
+  ],
+  [
+   7374,
+   "SafeMath: addition overflow"
+  ],
+  [
+   7755,
+   "alueLocked must be smal"
+  ],
+  [
+   7779,
+   "er than value"
+  ]
+ ],
+ "topics": [
+  [
+   2534,
+   "0x165f0b4cbf12dffdb01d3c5ae94531fd6a148ec98a8b9ef3483a89f6ed1a1780",
+   [
+    "OmnibusDeposit(address,address,uint256,uint8)"
+   ]
+  ],
+  [
+   3245,
+   "0xf3a705b61e96b45ffa3e2981a96ca42bea0cc9304bb9eb5d076f1a0cb53e5561",
+   [
+    "OmnibusWithdraw(address,address,uint256,uint8)"
+   ]
+  ],
+  [
+   5353,
+   "0x7bbff60f84adf6a9b6881c0bae9f63e6f324d55f6ddeb2cf3213414a2f058d4a",
+   [
+    "Issue(address,uint256,uint256)"
+   ]
+  ],
+  [
+   6508,
+   "0x536166654d6174683a207375627472616374696f6e206f766572666c6f770000",
+   []
+  ],
+  [
+   7374,
+   "0x536166654d6174683a206164646974696f6e206f766572666c6f770000000000",
+   []
+  ]
+ ],
+ "storage": [
+  {
+   "slot": "0000",
+   "offset": 0,
+   "type": "mapping(address => uint256)",
+   "reads": [
+    "04e5bd65",
+    "79a9ecab",
+    "85e9c5bf",
+    "8948a469",
+    "8d876d38",
+    "bd5f8572"
+   ],
+   "writes": [
+    "04e5bd65",
+    "79a9ecab",
+    "85e9c5bf",
+    "8948a469",
+    "8d876d38",
+    "bd5f8572"
+   ]
+  },
+  {
+   "slot": "0001",
+   "offset": 0,
+   "type": "uint256[]",
+   "reads": [
+    "04e5bd65",
+    "74796a67",
+    "79a9ecab",
+    "85e9c5bf",
+    "8948a469",
+    "8d876d38"
+   ],
+   "writes": [
+    "74796a67",
+    "8948a469"
+   ]
+  },
+  {
+   "slot": "0002",
+   "offset": 0,
+   "type": "uint256",
+   "reads": [
+    "04e5bd65",
+    "85e9c5bf",
+    "8948a469"
+   ],
+   "writes": [
+    "04e5bd65",
+    "85e9c5bf",
+    "8948a469"
+   ]
+  },
+  {
+   "slot": "0003",
+   "offset": 0,
+   "type": "uint256",
+   "reads": [
+    "85e9c5bf"
+   ],
+   "writes": [
+    "85e9c5bf"
+   ]
+  }
+ ]
+}

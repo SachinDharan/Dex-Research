@@ -1,0 +1,200 @@
+[
+ {
+  "contract": "token",
+  "function": "transfer(address,uint256)",
+  "stranger": "revert (no message)",
+  "holder": "revert (no message)",
+  "exchange role": "revert (no message)",
+  "issuer role": "revert (no message)",
+  "master role / owner": "revert (no message)"
+ },
+ {
+  "contract": "token",
+  "function": "approve(address,uint256)",
+  "stranger": "ok",
+  "holder": "ok",
+  "exchange role": "ok",
+  "issuer role": "ok",
+  "master role / owner": "ok"
+ },
+ {
+  "contract": "token",
+  "function": "transferFrom(address,address,uint256)",
+  "stranger": "revert (no message)",
+  "holder": "revert (no message)",
+  "exchange role": "revert (no message)",
+  "issuer role": "revert (no message)",
+  "master role / owner": "revert (no message)"
+ },
+ {
+  "contract": "token",
+  "function": "issueTokens(address,uint256)",
+  "stranger": "revert: Insufficient trust level",
+  "holder": "revert: Insufficient trust level",
+  "exchange role": "revert: Insufficient trust level",
+  "issuer role": "ok",
+  "master role / owner": "ok"
+ },
+ {
+  "contract": "token",
+  "function": "burn(address,uint256,string)",
+  "stranger": "revert: Insufficient trust level",
+  "holder": "revert: Insufficient trust level",
+  "exchange role": "revert: Insufficient trust level",
+  "issuer role": "ok",
+  "master role / owner": "ok"
+ },
+ {
+  "contract": "token",
+  "function": "seize(address,address,uint256,string)",
+  "stranger": "revert: Insufficient trust level",
+  "holder": "revert: Insufficient trust level",
+  "exchange role": "revert: Insufficient trust level",
+  "issuer role": "ok",
+  "master role / owner": "ok"
+ },
+ {
+  "contract": "token",
+  "function": "pause()",
+  "stranger": "revert: Insufficient trust level",
+  "holder": "revert: Insufficient trust level",
+  "exchange role": "revert: Insufficient trust level",
+  "issuer role": "ok",
+  "master role / owner": "ok"
+ },
+ {
+  "contract": "token",
+  "function": "setDSService(uint256,address)",
+  "stranger": "revert: Insufficient trust level",
+  "holder": "revert: Insufficient trust level",
+  "exchange role": "revert: Insufficient trust level",
+  "issuer role": "revert: Insufficient trust level",
+  "master role / owner": "ok"
+ },
+ {
+  "contract": "token",
+  "function": "setCap(uint256)",
+  "stranger": "revert: Insufficient trust level",
+  "holder": "revert: Insufficient trust level",
+  "exchange role": "revert: Insufficient trust level",
+  "issuer role": "revert: Insufficient trust level",
+  "master role / owner": "ok"
+ },
+ {
+  "contract": "token",
+  "function": "transferOwnership(address)",
+  "stranger": "revert: Ownable: caller is not the owner",
+  "holder": "revert: Ownable: caller is not the owner",
+  "exchange role": "revert: Ownable: caller is not the owner",
+  "issuer role": "revert: Ownable: caller is not the owner",
+  "master role / owner": "ok"
+ },
+ {
+  "contract": "token proxy",
+  "function": "setTarget(address)",
+  "stranger": "revert (no message)",
+  "holder": "revert (no message)",
+  "exchange role": "revert (no message)",
+  "issuer role": "revert (no message)",
+  "master role / owner": "ok"
+ },
+ {
+  "contract": "token proxy",
+  "function": "setOwner(address)",
+  "stranger": "revert (no message)",
+  "holder": "revert (no message)",
+  "exchange role": "revert (no message)",
+  "issuer role": "revert (no message)",
+  "master role / owner": "ok"
+ },
+ {
+  "contract": "lock manager",
+  "function": "lockInvestor(string)",
+  "stranger": "revert: Insufficient trust level",
+  "holder": "revert: Insufficient trust level",
+  "exchange role": "revert: Insufficient trust level",
+  "issuer role": "ok",
+  "master role / owner": "ok"
+ },
+ {
+  "contract": "lock manager",
+  "function": "unlockInvestor(string)",
+  "stranger": "revert: Insufficient trust level",
+  "holder": "revert: Insufficient trust level",
+  "exchange role": "revert: Insufficient trust level",
+  "issuer role": "revert: Investor is not locked",
+  "master role / owner": "revert: Investor is not locked"
+ },
+ {
+  "contract": "lock manager",
+  "function": "addManualLockRecord(address,uint256,string,uint256)",
+  "stranger": "revert: Insufficient trust level",
+  "holder": "revert: Insufficient trust level",
+  "exchange role": "revert: Insufficient trust level",
+  "issuer role": "ok",
+  "master role / owner": "ok"
+ },
+ {
+  "contract": "registry",
+  "function": "registerInvestor(string,string)",
+  "stranger": "revert: Insufficient trust level",
+  "holder": "revert: Insufficient trust level",
+  "exchange role": "ok",
+  "issuer role": "ok",
+  "master role / owner": "ok"
+ },
+ {
+  "contract": "registry",
+  "function": "addWallet(address,string)",
+  "stranger": "revert: Insufficient trust level",
+  "holder": "revert: Insufficient trust level",
+  "exchange role": "ok",
+  "issuer role": "ok",
+  "master role / owner": "ok"
+ },
+ {
+  "contract": "registry",
+  "function": "removeWallet(address,string)",
+  "stranger": "revert: Insufficient trust level",
+  "holder": "revert: Insufficient trust level",
+  "exchange role": "revert (no message)",
+  "issuer role": "revert (no message)",
+  "master role / owner": "revert (no message)"
+ },
+ {
+  "contract": "trust service",
+  "function": "setRole(address,uint8)",
+  "stranger": "revert (no message)",
+  "holder": "revert (no message)",
+  "exchange role": "revert (no message)",
+  "issuer role": "ok",
+  "master role / owner": "ok"
+ },
+ {
+  "contract": "trust service",
+  "function": "removeRole(address)",
+  "stranger": "revert (no message)",
+  "holder": "revert (no message)",
+  "exchange role": "revert (no message)",
+  "issuer role": "ok",
+  "master role / owner": "ok"
+ },
+ {
+  "contract": "wallet manager",
+  "function": "addPlatformWallet(address)",
+  "stranger": "revert: Insufficient trust level",
+  "holder": "revert: Insufficient trust level",
+  "exchange role": "revert: Insufficient trust level",
+  "issuer role": "ok",
+  "master role / owner": "ok"
+ },
+ {
+  "contract": "compliance settings",
+  "function": "setUSLockPeriod(uint256)",
+  "stranger": "revert: Insufficient trust level",
+  "holder": "revert: Insufficient trust level",
+  "exchange role": "revert: Insufficient trust level",
+  "issuer role": "ok",
+  "master role / owner": "ok"
+ }
+]

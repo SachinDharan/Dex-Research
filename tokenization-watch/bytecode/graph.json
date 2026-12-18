@@ -1,0 +1,341 @@
+{
+ "REGISTRY_SERVICE": [
+  {
+   "block": 13058630,
+   "address": "0xe13754c2b015fb78547c5c5272e5da058458eecc",
+   "bytes": 593,
+   "is_proxy": true,
+   "proxy_owner_now": "0xb053389939e0631133fc4aefd34b485ca5ff2b65",
+   "targets": [
+    {
+     "block": 13058412,
+     "address": "0x14e68e0296f795dccdf969735e8b361926829640",
+     "bytes": 23673,
+     "sha256": "58c5c3cbbae35dfc",
+     "verified_name": null,
+     "creator": "0x579c397e2bd199d8a0ec9490a9284c938aee18c1",
+     "creation_tx": "0x502b7d55473ccce2a172a88e8abee7e964018d1c7d08ba788f0d0b36f86d8481",
+     "libraries": []
+    }
+   ],
+   "log_count": 191
+  }
+ ],
+ "TOKEN_ISSUER": [
+  {
+   "block": 13058636,
+   "address": "0x1dc0cdc502d95048abff551fecbe8d53ca5df585",
+   "bytes": 593,
+   "is_proxy": true,
+   "proxy_owner_now": "0xb053389939e0631133fc4aefd34b485ca5ff2b65",
+   "targets": [
+    {
+     "block": 13058502,
+     "address": "0x50660c99d9cbbb07911b48b3ede81845abad66b4",
+     "bytes": 8020,
+     "sha256": "a55c321186b452ee",
+     "verified_name": null,
+     "creator": "0x579c397e2bd199d8a0ec9490a9284c938aee18c1",
+     "creation_tx": "0x21e72afbc357fb8b862029cfac5664e722b3f0f015545ca0569c65250ce605b5",
+     "libraries": []
+    },
+    {
+     "block": 19612978,
+     "address": "0xee062bbe382c3b6d684fc6711eab153904be4911",
+     "bytes": 7862,
+     "sha256": "ae2790ce48e0282f",
+     "verified_name": null,
+     "creator": "0xb053389939e0631133fc4aefd34b485ca5ff2b65",
+     "creation_tx": "0x0c6052fbc73c31ceb95851aa897e7ea1e853fe5840540c5f032348c8349d5d6a",
+     "libraries": []
+    }
+   ],
+   "log_count": 9
+  }
+ ],
+ "WALLET_REGISTRAR": [
+  {
+   "block": 13058639,
+   "address": "0x2e53d0f6a85e342ae2eaf8680c6af070f4647822",
+   "bytes": 593,
+   "is_proxy": true,
+   "proxy_owner_now": "0x65637b01c026687c65623b5f962b350151f1885b",
+   "targets": [
+    {
+     "block": 13058507,
+     "address": "0xdd1eddb7202bc17dc2dfcc82e0db3f6c0e7c29aa",
+     "bytes": 6403,
+     "sha256": "13b91f3a7d0bb5e3",
+     "verified_name": null,
+     "creator": "0x579c397e2bd199d8a0ec9490a9284c938aee18c1",
+     "creation_tx": "0xc76ec74bde050f66f93ed9191f78471ccaac67b76f58f4f61e6b9131bc894116",
+     "libraries": []
+    }
+   ],
+   "log_count": 6
+  }
+ ],
+ "TRANSACTION_RELAYER": [
+  {
+   "block": 13058640,
+   "address": "0xb0c9b5d4bcd8b97fff857f0f3a1b8167d2b4290a",
+   "bytes": 593,
+   "is_proxy": true,
+   "proxy_owner_now": "0xd69fefe5df62373dcbde3e1f9625cf334a2dae78",
+   "targets": [
+    {
+     "block": 13058538,
+     "address": "0x1b351f09402ca11d37fe9672ce442177009e5355",
+     "bytes": 4146,
+     "sha256": "dca7b439c3650353",
+     "verified_name": null,
+     "creator": "0x579c397e2bd199d8a0ec9490a9284c938aee18c1",
+     "creation_tx": "0xf952dbed1c262a277c13adcd2487b8e85149683706dfc8a90bdbfec4f5364133",
+     "libraries": []
+    },
+    {
+     "block": 14391348,
+     "address": "0xc3aac49f4cedf3fb346f7dbc9bacef9d461fce50",
+     "bytes": 7388,
+     "sha256": "9e5658c65b805228",
+     "verified_name": null,
+     "creator": "0x579c397e2bd199d8a0ec9490a9284c938aee18c1",
+     "creation_tx": "0x428dbf1f5916e74189dc118b0e9cb8f75feb4353da57c0be609b913027e9a3b3",
+     "libraries": []
+    },
+    {
+     "block": 26594005,
+     "address": "0x0000000000000000000000000000000000000000",
+     "bytes": 0,
+     "sha256": "e3b0c44298fc1c14",
+     "verified_name": null,
+     "creator": "",
+     "creation_tx": null,
+     "libraries": []
+    }
+   ],
+   "log_count": 9
+  },
+  {
+   "block": 26593411,
+   "address": "0x0000000000000000000000000000000000000000"
+  },
+  {
+   "block": 26594004,
+   "address": "0x1401a58c0a85cf4c19de8034d024fdef005aa06a",
+   "bytes": 163,
+   "is_proxy": false,
+   "sha256": "f6e16d138972352c",
+   "verified_name": null,
+   "creator": "0x0c81357a047581bf078a323821226698d39618b8",
+   "creation_tx": "0xdacd5c45d770ffd4d5630862a9ac15c322220cc20d021b6e45cf12436c575404",
+   "libraries": []
+  }
+ ],
+ "OMNIBUS_TBE_CONTROLLER": [
+  {
+   "block": 13058676,
+   "address": "0x554bf70a929ed2bd5461a168a52a6d5141072a90",
+   "bytes": 593,
+   "is_proxy": true,
+   "proxy_owner_now": "0xb053389939e0631133fc4aefd34b485ca5ff2b65",
+   "targets": [
+    {
+     "block": 13058524,
+     "address": "0xf39cbe8b26bdfa38c16577ca3099a67467bc52a2",
+     "bytes": 13313,
+     "sha256": "c238042e1aca9f1d",
+     "verified_name": null,
+     "creator": "0x579c397e2bd199d8a0ec9490a9284c938aee18c1",
+     "creation_tx": "0xf239316af2048f099c11a09bde447c7124b9c6fa24ec9974179ebc373ef98ae6",
+     "libraries": []
+    },
+    {
+     "block": 13265154,
+     "address": "0x7991d5d0b40561c10a60acfd2e68bc74e81b7b55",
+     "bytes": 7799,
+     "sha256": "f2f0f30d18aa0390",
+     "verified_name": null,
+     "creator": "0x579c397e2bd199d8a0ec9490a9284c938aee18c1",
+     "creation_tx": "0x0aaeae2bfb6aebbaa463b466fff84e972e0f6589d9e4fd4ec9789a8f5ae52011",
+     "libraries": []
+    },
+    {
+     "block": 16270959,
+     "address": "0xe90158716fa259a8974d0e7ee07db2a521039fa8",
+     "bytes": 12767,
+     "sha256": "d94d1e9a93b9bf8f",
+     "verified_name": null,
+     "creator": "0xb053389939e0631133fc4aefd34b485ca5ff2b65",
+     "creation_tx": "0x3a8e46f68909a21a2fdeed3f16e2b0386d0464b7b1262bc25af17c5bd85897a1",
+     "libraries": []
+    },
+    {
+     "block": 16276193,
+     "address": "0xb1a495e8ddb07da8c29bdcf372cd3d88612505a2",
+     "bytes": 7814,
+     "sha256": "01e2ea6c586650c4",
+     "verified_name": null,
+     "creator": "0xb053389939e0631133fc4aefd34b485ca5ff2b65",
+     "creation_tx": "0xe2e6b5a4b1572e8e9ca6c09ce017f385612dce985a09f530b1b1fbc432d8e9ef",
+     "libraries": []
+    }
+   ],
+   "log_count": 11
+  }
+ ],
+ "TRUST_SERVICE": [
+  {
+   "block": 13058698,
+   "address": "0x55650d436b06f1ee2453ed9ea51d44b4098b794f",
+   "bytes": 593,
+   "is_proxy": true,
+   "proxy_owner_now": "0xb053389939e0631133fc4aefd34b485ca5ff2b65",
+   "targets": [
+    {
+     "block": 13058396,
+     "address": "0x1efd36007f7f4306cf03cd7247f1e76efa41ccd2",
+     "bytes": 9122,
+     "sha256": "76ce3f5936535371",
+     "verified_name": null,
+     "creator": "0x579c397e2bd199d8a0ec9490a9284c938aee18c1",
+     "creation_tx": "0x8d4079ee96f4776b9fcdb285b9fd5f5d239d3004fc40744bb1b77143f5d1f13c",
+     "libraries": []
+    }
+   ],
+   "log_count": 30
+  }
+ ],
+ "COMPLIANCE_SERVICE": [
+  {
+   "block": 13058699,
+   "address": "0x3535dd2e7bb981fca0a649d2d0ec8dfbdb229b89",
+   "bytes": 593,
+   "is_proxy": true,
+   "proxy_owner_now": "0xb053389939e0631133fc4aefd34b485ca5ff2b65",
+   "targets": [
+    {
+     "block": 13058431,
+     "address": "0x380f57efb7f5cb2acd4297ccfbd2114d844c6cd8",
+     "bytes": 16818,
+     "sha256": "88cf551c11aef39d",
+     "verified_name": null,
+     "creator": "0xecca406bc092da08145c76d282df6afd9c3351f9",
+     "creation_tx": "0xfda80b0e86dc85809130ae5a5b894c93c3f42f6e6313a5b80cf78ec9d0a3f28d",
+     "libraries": [
+      "0xf9267125c9befde549d0f0eb03352d839ff474cb"
+     ]
+    },
+    {
+     "block": 13265169,
+     "address": "0x3cecd89d00612a07f014e52cd5b44765d3c150c6",
+     "bytes": 7181,
+     "sha256": "6b0930c58cc3aef4",
+     "verified_name": null,
+     "creator": "0x579c397e2bd199d8a0ec9490a9284c938aee18c1",
+     "creation_tx": "0xc1ec632b6c5f884fd1d3157374a3a0910eba361f4458218f4ea1418b56a5ea33",
+     "libraries": []
+    }
+   ],
+   "log_count": 12
+  }
+ ],
+ "COMPLIANCE_CONFIGURATION_SERVICE": [
+  {
+   "block": 13058703,
+   "address": "0xf2cb6c8bba799969c5ee037eb02537456b9782d6",
+   "bytes": 593,
+   "is_proxy": true,
+   "proxy_owner_now": "0xb053389939e0631133fc4aefd34b485ca5ff2b65",
+   "targets": [
+    {
+     "block": 13058457,
+     "address": "0xe5554bf7337d2195267fd4067e2caf213c06aac3",
+     "bytes": 16349,
+     "sha256": "8ab1a75ebe316886",
+     "verified_name": null,
+     "creator": "0xecca406bc092da08145c76d282df6afd9c3351f9",
+     "creation_tx": "0xfb8597139dc3c49e9f33b9b51e81cea3f1440b102eec5e53aa94d515afe9e7c2",
+     "libraries": []
+    },
+    {
+     "block": 13265128,
+     "address": "0xf3c747bf52b3bdf92a969576b506b5c32027bbf9",
+     "bytes": 16887,
+     "sha256": "f18104a4f9e82ad4",
+     "verified_name": null,
+     "creator": "0x579c397e2bd199d8a0ec9490a9284c938aee18c1",
+     "creation_tx": "0x2b4f6635579fa25af1c76bcf72c73cd512fc7df8fa525d46bcab22f78bf0e3d7",
+     "libraries": []
+    }
+   ],
+   "log_count": 125
+  }
+ ],
+ "WALLET_MANAGER": [
+  {
+   "block": 13058705,
+   "address": "0x2ad8de90835e76764fee3047df644681d7835d6c",
+   "bytes": 593,
+   "is_proxy": true,
+   "proxy_owner_now": "0xb053389939e0631133fc4aefd34b485ca5ff2b65",
+   "targets": [
+    {
+     "block": 13058474,
+     "address": "0x1894bc5f85ac82589cd2d6d98beb08ff8a0cf332",
+     "bytes": 7641,
+     "sha256": "49ae1a02b9f07419",
+     "verified_name": null,
+     "creator": "0x579c397e2bd199d8a0ec9490a9284c938aee18c1",
+     "creation_tx": "0x8197976366b2a4afc5bd61979d9920413cdcd74d18389b7e5b34d305bd8c203a",
+     "libraries": []
+    }
+   ],
+   "log_count": 11
+  }
+ ],
+ "LOCK_MANAGER": [
+  {
+   "block": 13058712,
+   "address": "0x2f46ca57660b506a72b2827a73690cc93832bd08",
+   "bytes": 593,
+   "is_proxy": true,
+   "proxy_owner_now": "0xb053389939e0631133fc4aefd34b485ca5ff2b65",
+   "targets": [
+    {
+     "block": 13058479,
+     "address": "0x47efb64e160ba6968963d6645244e1d16dacd7c1",
+     "bytes": 17886,
+     "sha256": "1ba6fa0d03b105a5",
+     "verified_name": null,
+     "creator": "0x579c397e2bd199d8a0ec9490a9284c938aee18c1",
+     "creation_tx": "0x937a468d60cc99017e439a925638f13bf9aa98c789a0de5114c71e0233b072c9",
+     "libraries": []
+    }
+   ],
+   "log_count": 10
+  }
+ ],
+ "TOKEN_REALLOCATOR": [
+  {
+   "block": 15278285,
+   "address": "0x6b04967de7224ca6d5273b7bfdedaf022a70da8a",
+   "bytes": 754,
+   "is_proxy": true,
+   "proxy_owner_now": "0xb053389939e0631133fc4aefd34b485ca5ff2b65",
+   "targets": [
+    {
+     "block": 15278277,
+     "address": "0x7bdff8b43d3a44bef4261348182743eb9adcd384",
+     "bytes": 7036,
+     "sha256": "3b51f71ce67d9c25",
+     "verified_name": null,
+     "creator": "0xd69fefe5df62373dcbde3e1f9625cf334a2dae78",
+     "creation_tx": "0xd165409bf4e4d14eeae56a4f5ef7f84a0103e84a113bb0d476d04d8483b1bee5",
+     "libraries": []
+    }
+   ],
+   "log_count": 8
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "data": {
+  "parsed": {
+   "info": {
+    "decimals": 9,
+    "extensions": [
+     {
+      "extension": "scaledUiAmountConfig",
+      "state": {
+       "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+       "multiplier": "1.0028331738274692",
+       "newMultiplier": "1.0028331738274692",
+       "newMultiplierEffectiveTimestamp": 1796173444
+      }
+     },
+     {
+      "extension": "metadataPointer",
+      "state": {
+       "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+       "metadataAddress": "gEGtLTPNQ7jcg25zTetkbmF7teoDLcrfTnQfmn2ondo"
+      }
+     },
+     {
+      "extension": "pausableConfig",
+      "state": {
+       "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+       "paused": false
+      }
+     },
+     {
+      "extension": "defaultAccountState",
+      "state": {
+       "accountState": "initialized"
+      }
+     },
+     {
+      "extension": "confidentialTransferMint",
+      "state": {
+       "auditorElgamalPubkey": null,
+       "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+       "autoApproveNewAccounts": false
+      }
+     },
+     {
+      "extension": "transferHook",
+      "state": {
+       "authority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+       "programId": null
+      }
+     },
+     {
+      "extension": "tokenMetadata",
+      "state": {
+       "additionalMetadata": [],
+       "mint": "gEGtLTPNQ7jcg25zTetkbmF7teoDLcrfTnQfmn2ondo",
+       "name": "NVIDIA (Ondo Tokenized)",
+       "symbol": "NVDAon",
+       "updateAuthority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+       "uri": "https://app.ondo.finance/api/v2/assets/NVDAon/sol_metadata.json"
+      }
+     }
+    ],
+    "freezeAuthority": "51QVCuHfL1FeNjd8BDeffCKhCcAYoULnVB3yjNhShiuK",
+    "isInitialized": true,
+    "mintAuthority": "9foMHsSDq7nMg4WPusSz9eY7tyxyukqborA8GyU5cUxD",
+    "supply": "6237229413650"
+   },
+   "type": "mint"
+  },
+  "program": "spl-token-2022",
+  "space": 649
+ },
+ "executable": false,
+ "lamports": 5407920,
+ "owner": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+ "rentEpoch": 18446744073709551615,
+ "space": 649
+}
