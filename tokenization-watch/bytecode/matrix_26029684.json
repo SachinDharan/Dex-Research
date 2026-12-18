@@ -1,0 +1,227 @@
+[
+ {
+  "holder": "0x0962e5e430c512005e1345af2b05d260e9347099",
+  "balance": 412850.84515386,
+  "to_other_holder(0xb6ffc6)": "16:Tokens Locked",
+  "to_0xf0b9": "16:Tokens Locked",
+  "to_stranger": "16:Tokens Locked",
+  "transfer_call_to_other": "REVERT:Tokens Locked",
+  "transfer_call_to_0xf0b9": "REVERT:Tokens Locked"
+ },
+ {
+  "holder": "0xb6ffc6f5f6c98dc08348760994fe55522fe61401",
+  "balance": 9957.75618633,
+  "to_other_holder(0x0962e5)": "0:Valid",
+  "to_0xf0b9": "0:Valid",
+  "to_stranger": "20:Wallet not in registry Service",
+  "transfer_call_to_other": "0x00000000000000000000000000000000000000",
+  "transfer_call_to_0xf0b9": "0x00000000000000000000000000000000000000"
+ },
+ {
+  "holder": "0x2e6ca61bd7383da53efa3a64621e121c6fea74e0",
+  "balance": 5290.25258198,
+  "to_other_holder(0x0962e5)": "0:Valid",
+  "to_0xf0b9": "0:Valid",
+  "to_stranger": "20:Wallet not in registry Service",
+  "transfer_call_to_other": "0x00000000000000000000000000000000000000",
+  "transfer_call_to_0xf0b9": "0x00000000000000000000000000000000000000"
+ },
+ {
+  "holder": "0x9d247dd0186978d9d4e20857581d9ab8d8c4776d",
+  "balance": 3680.27033732,
+  "to_other_holder(0x0962e5)": "0:Valid",
+  "to_0xf0b9": "0:Valid",
+  "to_stranger": "20:Wallet not in registry Service",
+  "transfer_call_to_other": "0x00000000000000000000000000000000000000",
+  "transfer_call_to_0xf0b9": "0x00000000000000000000000000000000000000"
+ },
+ {
+  "holder": "0x3d3a8a5e73385756ed7de25c1954740a7623bd38",
+  "balance": 1263.07178132,
+  "to_other_holder(0x0962e5)": "0:Valid",
+  "to_0xf0b9": "0:Valid",
+  "to_stranger": "20:Wallet not in registry Service",
+  "transfer_call_to_other": "0x00000000000000000000000000000000000000",
+  "transfer_call_to_0xf0b9": "0x00000000000000000000000000000000000000"
+ },
+ {
+  "holder": "0x6db316e13be8c042c23dadeb87b76b8418431303",
+  "balance": 1179.57410541,
+  "to_other_holder(0x0962e5)": "0:Valid",
+  "to_0xf0b9": "0:Valid",
+  "to_stranger": "20:Wallet not in registry Service",
+  "transfer_call_to_other": "0x00000000000000000000000000000000000000",
+  "transfer_call_to_0xf0b9": "0x00000000000000000000000000000000000000"
+ },
+ {
+  "holder": "0xeb9caec214583e4e2f6336152dc681e7df717df1",
+  "balance": 1179.57410541,
+  "to_other_holder(0x0962e5)": "0:Valid",
+  "to_0xf0b9": "0:Valid",
+  "to_stranger": "20:Wallet not in registry Service",
+  "transfer_call_to_other": "0x00000000000000000000000000000000000000",
+  "transfer_call_to_0xf0b9": "0x00000000000000000000000000000000000000"
+ },
+ {
+  "holder": "0x7fd140395a067515bac11391db439130ca16a454",
+  "balance": 1179.57410541,
+  "to_other_holder(0x0962e5)": "0:Valid",
+  "to_0xf0b9": "0:Valid",
+  "to_stranger": "20:Wallet not in registry Service",
+  "transfer_call_to_other": "0x00000000000000000000000000000000000000",
+  "transfer_call_to_0xf0b9": "0x00000000000000000000000000000000000000"
+ },
+ {
+  "holder": "0x28e502f17b2cdb3e337560783cbc6ca4c994b338",
+  "balance": 1179.57410541,
+  "to_other_holder(0x0962e5)": "0:Valid",
+  "to_0xf0b9": "0:Valid",
+  "to_stranger": "20:Wallet not in registry Service",
+  "transfer_call_to_other": "0x00000000000000000000000000000000000000",
+  "transfer_call_to_0xf0b9": "0x00000000000000000000000000000000000000"
+ },
+ {
+  "holder": "0x22f436622ad134d0c9ac7e1b5061626d21dc9df5",
+  "balance": 1179.57410541,
+  "to_other_holder(0x0962e5)": "0:Valid",
+  "to_0xf0b9": "0:Valid",
+  "to_stranger": "20:Wallet not in registry Service",
+  "transfer_call_to_other": "0x00000000000000000000000000000000000000",
+  "transfer_call_to_0xf0b9": "0x00000000000000000000000000000000000000"
+ },
+ {
+  "holder": "0xc31da1701d8a6866847167179dfaa6e7cb256247",
+  "balance": 1179.57410541,
+  "to_other_holder(0x0962e5)": "0:Valid",
+  "to_0xf0b9": "0:Valid",
+  "to_stranger": "20:Wallet not in registry Service",
+  "transfer_call_to_other": "0x00000000000000000000000000000000000000",
+  "transfer_call_to_0xf0b9": "0x00000000000000000000000000000000000000"
+ },
+ {
+  "holder": "0x291fcd11bfeda0932927fe6ca95a4b20cb4fff2d",
+  "balance": 1179.57410541,
+  "to_other_holder(0x0962e5)": "0:Valid",
+  "to_0xf0b9": "0:Valid",
+  "to_stranger": "20:Wallet not in registry Service",
+  "transfer_call_to_other": "0x00000000000000000000000000000000000000",
+  "transfer_call_to_0xf0b9": "0x00000000000000000000000000000000000000"
+ },
+ {
+  "holder": "0x4fb2c434b1bb91b0ca59f1f48be6cae6aa768e45",
+  "balance": 1179.57410541,
+  "to_other_holder(0x0962e5)": "0:Valid",
+  "to_0xf0b9": "0:Valid",
+  "to_stranger": "20:Wallet not in registry Service",
+  "transfer_call_to_other": "0x00000000000000000000000000000000000000",
+  "transfer_call_to_0xf0b9": "0x00000000000000000000000000000000000000"
+ },
+ {
+  "holder": "0x37709f9956a7b6b9d400c2408761ff49effd83fa",
+  "balance": 1096.59534285,
+  "to_other_holder(0x0962e5)": "0:Valid",
+  "to_0xf0b9": "0:Valid",
+  "to_stranger": "20:Wallet not in registry Service",
+  "transfer_call_to_other": "0x00000000000000000000000000000000000000",
+  "transfer_call_to_0xf0b9": "0x00000000000000000000000000000000000000"
+ },
+ {
+  "holder": "0x399fc6518cfffa91a516681dcf819f8adb8cd379",
+  "balance": 1096.59534285,
+  "to_other_holder(0x0962e5)": "0:Valid",
+  "to_0xf0b9": "0:Valid",
+  "to_stranger": "20:Wallet not in registry Service",
+  "transfer_call_to_other": "0x00000000000000000000000000000000000000",
+  "transfer_call_to_0xf0b9": "0x00000000000000000000000000000000000000"
+ },
+ {
+  "holder": "0xfb8ad202faf7aeb536f610166a05b2194a7a2632",
+  "balance": 1096.59534285,
+  "to_other_holder(0x0962e5)": "0:Valid",
+  "to_0xf0b9": "0:Valid",
+  "to_stranger": "20:Wallet not in registry Service",
+  "transfer_call_to_other": "0x00000000000000000000000000000000000000",
+  "transfer_call_to_0xf0b9": "0x00000000000000000000000000000000000000"
+ },
+ {
+  "holder": "0x722ec79b5413de88386b521632a49c586b131a83",
+  "balance": 1081.66832002,
+  "to_other_holder(0x0962e5)": "0:Valid",
+  "to_0xf0b9": "0:Valid",
+  "to_stranger": "20:Wallet not in registry Service",
+  "transfer_call_to_other": "0x00000000000000000000000000000000000000",
+  "transfer_call_to_0xf0b9": "0x00000000000000000000000000000000000000"
+ },
+ {
+  "holder": "0xf4d1c44e3deea9698f772edaa9190c6495e9bcf8",
+  "balance": 1070.95873271,
+  "to_other_holder(0x0962e5)": "0:Valid",
+  "to_0xf0b9": "0:Valid",
+  "to_stranger": "20:Wallet not in registry Service",
+  "transfer_call_to_other": "0x00000000000000000000000000000000000000",
+  "transfer_call_to_0xf0b9": "0x00000000000000000000000000000000000000"
+ },
+ {
+  "holder": "0x43016eee30f1d9ce95dc0fe4014d5cb7cfc482bf",
+  "balance": 1058.05051641,
+  "to_other_holder(0x0962e5)": "0:Valid",
+  "to_0xf0b9": "0:Valid",
+  "to_stranger": "20:Wallet not in registry Service",
+  "transfer_call_to_other": "0x00000000000000000000000000000000000000",
+  "transfer_call_to_0xf0b9": "0x00000000000000000000000000000000000000"
+ },
+ {
+  "holder": "0xec5f211a307a2ad91b4c31361c982d4371020252",
+  "balance": 1027.9717823,
+  "to_other_holder(0x0962e5)": "0:Valid",
+  "to_0xf0b9": "0:Valid",
+  "to_stranger": "20:Wallet not in registry Service",
+  "transfer_call_to_other": "0x00000000000000000000000000000000000000",
+  "transfer_call_to_0xf0b9": "0x00000000000000000000000000000000000000"
+ },
+ {
+  "holder": "0x5dbca746d508dd8cfb522ff572ca7c8d3c16da5e",
+  "balance": 1025.10632456,
+  "to_other_holder(0x0962e5)": "0:Valid",
+  "to_0xf0b9": "0:Valid",
+  "to_stranger": "20:Wallet not in registry Service",
+  "transfer_call_to_other": "0x00000000000000000000000000000000000000",
+  "transfer_call_to_0xf0b9": "0x00000000000000000000000000000000000000"
+ },
+ {
+  "holder": "0x64e22a64822b53f9da5469201b5773e88dc70f3e",
+  "balance": 1007.8,
+  "to_other_holder(0x0962e5)": "0:Valid",
+  "to_0xf0b9": "0:Valid",
+  "to_stranger": "20:Wallet not in registry Service",
+  "transfer_call_to_other": "0x00000000000000000000000000000000000000",
+  "transfer_call_to_0xf0b9": "0x00000000000000000000000000000000000000"
+ },
+ {
+  "holder": "0xe328a05acbd7d636a944335f1df9ac58c0d05582",
+  "balance": 42.43621589,
+  "to_other_holder(0x0962e5)": "0:Valid",
+  "to_0xf0b9": "0:Valid",
+  "to_stranger": "20:Wallet not in registry Service",
+  "transfer_call_to_other": "0x00000000000000000000000000000000000000",
+  "transfer_call_to_0xf0b9": "0x00000000000000000000000000000000000000"
+ },
+ {
+  "holder": "0x688982225d25a360bbdac414e839768ba62848f3",
+  "balance": 0.19247014,
+  "to_other_holder(0x0962e5)": "0:Valid",
+  "to_0xf0b9": "0:Valid",
+  "to_stranger": "20:Wallet not in registry Service",
+  "transfer_call_to_other": "0x00000000000000000000000000000000000000",
+  "transfer_call_to_0xf0b9": "0x00000000000000000000000000000000000000"
+ },
+ {
+  "holder": "0x032280f967248e29d6581eeb545c2a36229d8f61",
+  "balance": 0.01530937,
+  "to_other_holder(0x0962e5)": "0:Valid",
+  "to_0xf0b9": "0:Valid",
+  "to_stranger": "20:Wallet not in registry Service",
+  "transfer_call_to_other": "0x00000000000000000000000000000000000000",
+  "transfer_call_to_0xf0b9": "0x00000000000000000000000000000000000000"
+ }
+]

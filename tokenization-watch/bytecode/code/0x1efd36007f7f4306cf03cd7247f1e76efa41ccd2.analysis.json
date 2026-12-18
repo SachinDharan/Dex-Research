@@ -1,0 +1,471 @@
+{
+ "bytes": 9122,
+ "meta": "a265627a7a723158205901f34fb6bf9fb09c2463e1482daec95ab6ac3dc4f0214f6392e3a1a223b39564736f6c6343000511",
+ "functions": [
+  {
+   "selector": "0x0120e355",
+   "offset": 327,
+   "args": "bytes,address",
+   "mut": "nonpayable",
+   "names": [
+    "addResource(string,address)"
+   ]
+  },
+  {
+   "selector": "0x0d8e6e2c",
+   "offset": 504,
+   "args": "",
+   "mut": "view",
+   "names": [
+    "getVersion()"
+   ]
+  },
+  {
+   "selector": "0x158ef93e",
+   "offset": 592,
+   "args": "",
+   "mut": "view",
+   "names": [
+    "initialized()"
+   ]
+  },
+  {
+   "selector": "0x2a0bacc6",
+   "offset": 620,
+   "args": "address",
+   "mut": "view",
+   "names": [
+    "getEntityByOperator(address)"
+   ]
+  },
+  {
+   "selector": "0x335eb2cd",
+   "offset": 775,
+   "args": "bytes,address",
+   "mut": "nonpayable",
+   "names": [
+    "removeOperator(string,address)"
+   ]
+  },
+  {
+   "selector": "0x34bbf344",
+   "offset": 950,
+   "args": "address",
+   "mut": "view",
+   "names": [
+    "getEntityByResource(address)"
+   ]
+  },
+  {
+   "selector": "0x4339b421",
+   "offset": 988,
+   "args": "",
+   "mut": "pure",
+   "names": [
+    "ISSUER()"
+   ]
+  },
+  {
+   "selector": "0x44276733",
+   "offset": 1018,
+   "args": "address",
+   "mut": "view",
+   "names": [
+    "getRole(address)"
+   ]
+  },
+  {
+   "selector": "0x471aedc2",
+   "offset": 1056,
+   "args": "",
+   "mut": "pure",
+   "names": [
+    "MASTER()"
+   ]
+  },
+  {
+   "selector": "0x4762155d",
+   "offset": 1064,
+   "args": "address",
+   "mut": "nonpayable",
+   "names": [
+    "removeRole(address)"
+   ]
+  },
+  {
+   "selector": "0x50545d2f",
+   "offset": 1102,
+   "args": "bytes,address",
+   "mut": "nonpayable",
+   "names": [
+    "addOperator(string,address)"
+   ]
+  },
+  {
+   "selector": "0x571c3e60",
+   "offset": 1277,
+   "args": "address,uint8",
+   "mut": "nonpayable",
+   "names": [
+    "setRole(address,uint8)"
+   ]
+  },
+  {
+   "selector": "0x6b4ef495",
+   "offset": 1324,
+   "args": "bytes,address,address",
+   "mut": "nonpayable",
+   "names": [
+    "changeEntityOwner(string,address,address)"
+   ]
+  },
+  {
+   "selector": "0x8129fc1c",
+   "offset": 1510,
+   "args": "",
+   "mut": "nonpayable",
+   "names": [
+    "initialize()"
+   ]
+  },
+  {
+   "selector": "0x83525394",
+   "offset": 1518,
+   "args": "",
+   "mut": "pure",
+   "names": [
+    "NONE()"
+   ]
+  },
+  {
+   "selector": "0xad545eca",
+   "offset": 1526,
+   "args": "bytes,address",
+   "mut": "nonpayable",
+   "names": [
+    "removeResource(string,address)"
+   ]
+  },
+  {
+   "selector": "0xb50e44b8",
+   "offset": 1701,
+   "args": "",
+   "mut": "pure",
+   "names": [
+    "EXCHANGE()"
+   ]
+  },
+  {
+   "selector": "0xb7fb6bd5",
+   "offset": 1709,
+   "args": "bytes,address",
+   "mut": "nonpayable",
+   "names": [
+    "addEntity(string,address)"
+   ]
+  },
+  {
+   "selector": "0xd74e87af",
+   "offset": 1884,
+   "args": "address",
+   "mut": "view",
+   "names": [
+    "getEntityByOwner(address)"
+   ]
+  },
+  {
+   "selector": "0xe6833863",
+   "offset": 1922,
+   "args": "address,address",
+   "mut": "view",
+   "names": [
+    "isResourceOwner(address,address)"
+   ]
+  },
+  {
+   "selector": "0xe7692ee5",
+   "offset": 1968,
+   "args": "address",
+   "mut": "nonpayable",
+   "names": [
+    "setServiceOwner(address)"
+   ]
+  },
+  {
+   "selector": "0xfd0a9c2b",
+   "offset": 2006,
+   "args": "address,address",
+   "mut": "view",
+   "names": [
+    "isResourceOperator(address,address)"
+   ]
+  }
+ ],
+ "strings": [
+  [
+   219,
+   "D'g3"
+  ],
+  [
+   252,
+   "PT]/"
+  ],
+  [
+   2513,
+   "Entity resource already exists"
+  ],
+  [
+   3869,
+   "Entity operator doesn't exist"
+  ],
+  [
+   4950,
+   "Entity operator already exists"
+  ],
+  [
+   5678,
+   "Entity owner doesn't exist"
+  ],
+  [
+   5926,
+   "Must be initialized from proxy"
+  ],
+  [
+   6641,
+   "Entity resource doesn't exist"
+  ],
+  [
+   6949,
+   "Entity already exists"
+  ],
+  [
+   7195,
+   "Entity owner already exists"
+  ],
+  [
+   8487,
+   "No direct role-to-role change"
+  ],
+  [
+   9025,
+   "ntract instance "
+  ],
+  [
+   9042,
+   "as alread"
+  ],
+  [
+   9052,
+   " been initialized"
+  ]
+ ],
+ "topics": [
+  [
+   2513,
+   "0x456e74697479207265736f7572636520616c7265616479206578697374730000",
+   []
+  ],
+  [
+   3869,
+   "0x456e74697479206f70657261746f7220646f65736e2774206578697374000000",
+   []
+  ],
+  [
+   4950,
+   "0x456e74697479206f70657261746f7220616c7265616479206578697374730000",
+   []
+  ],
+  [
+   5926,
+   "0x4d75737420626520696e697469616c697a65642066726f6d2070726f78790000",
+   []
+  ],
+  [
+   5995,
+   "0x405787fa12a823e0f2b7631cc41b3ba8828b3321ca811111fa75cd3aa3bb5ace",
+   []
+  ],
+  [
+   6641,
+   "0x456e74697479207265736f7572636520646f65736e2774206578697374000000",
+   []
+  ],
+  [
+   7195,
+   "0x456e74697479206f776e657220616c7265616479206578697374730000000000",
+   []
+  ],
+  [
+   8487,
+   "0x4e6f2064697265637420726f6c652d746f2d726f6c65206368616e6765000000",
+   []
+  ],
+  [
+   8617,
+   "0x2697af88d2f0a6794bada87955958248eb8cdeb5a15f2fd02ca2ea0ca62752ce",
+   [
+    "DSTrustServiceRoleAdded(address,uint8,address)"
+   ]
+  ],
+  [
+   8696,
+   "0x2dbc4aa05d692485497a03e4dd3c1943ac72af21831c50458e95403ed774571e",
+   [
+    "DSTrustServiceRoleRemoved(address,uint8,address)"
+   ]
+  ],
+  [
+   8764,
+   "0x405787fa12a823e0f2b7631cc41b3ba8828b3321ca811111fa75cd3aa3bb5ace",
+   []
+  ]
+ ],
+ "storage": [
+  {
+   "slot": "0000",
+   "offset": 0,
+   "type": "address",
+   "reads": [
+    "8129fc1c"
+   ],
+   "writes": []
+  },
+  {
+   "slot": "0001",
+   "offset": 0,
+   "type": "uint256",
+   "reads": [
+    "158ef93e",
+    "8129fc1c"
+   ],
+   "writes": []
+  },
+  {
+   "slot": "0001",
+   "offset": 20,
+   "type": "bool",
+   "reads": [
+    "158ef93e",
+    "8129fc1c"
+   ],
+   "writes": [
+    "8129fc1c"
+   ]
+  },
+  {
+   "slot": "0002",
+   "offset": 0,
+   "type": "uint256[]",
+   "reads": [
+    "0d8e6e2c"
+   ],
+   "writes": [
+    "8129fc1c"
+   ]
+  },
+  {
+   "slot": "0003",
+   "offset": 0,
+   "type": "address",
+   "reads": [
+    "e7692ee5"
+   ],
+   "writes": [
+    "8129fc1c",
+    "e7692ee5"
+   ]
+  },
+  {
+   "slot": "0004",
+   "offset": 0,
+   "type": "mapping(address => uint8)",
+   "reads": [
+    "0120e355",
+    "335eb2cd",
+    "44276733",
+    "4762155d",
+    "50545d2f",
+    "571c3e60",
+    "6b4ef495",
+    "ad545eca",
+    "b7fb6bd5",
+    "e7692ee5"
+   ],
+   "writes": [
+    "4762155d",
+    "571c3e60",
+    "8129fc1c",
+    "e7692ee5"
+   ]
+  },
+  {
+   "slot": "0005",
+   "offset": 0,
+   "type": "mapping(string => address)",
+   "reads": [
+    "0120e355",
+    "b7fb6bd5"
+   ],
+   "writes": [
+    "b7fb6bd5"
+   ]
+  },
+  {
+   "slot": "0006",
+   "offset": 0,
+   "type": "mapping(address => string)",
+   "reads": [
+    "335eb2cd",
+    "50545d2f",
+    "6b4ef495",
+    "b7fb6bd5",
+    "d74e87af",
+    "e6833863"
+   ],
+   "writes": [
+    "6b4ef495",
+    "b7fb6bd5"
+   ]
+  },
+  {
+   "slot": "0007",
+   "offset": 0,
+   "type": "mapping(address => string)",
+   "reads": [
+    "2a0bacc6",
+    "335eb2cd",
+    "50545d2f",
+    "fd0a9c2b"
+   ],
+   "writes": [
+    "335eb2cd",
+    "50545d2f"
+   ]
+  },
+  {
+   "slot": "0008",
+   "offset": 0,
+   "type": "mapping(address => string)",
+   "reads": [
+    "0120e355",
+    "34bbf344",
+    "ad545eca",
+    "e6833863",
+    "fd0a9c2b"
+   ],
+   "writes": [
+    "0120e355",
+    "ad545eca"
+   ]
+  },
+  {
+   "slot": "5acf",
+   "offset": 0,
+   "type": "uint256",
+   "reads": [],
+   "writes": [
+    "8129fc1c"
+   ]
+  }
+ ]
+}

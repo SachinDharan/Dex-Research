@@ -1,0 +1,19 @@
+{
+ "blocklist": {
+  "OwnershipTransferStarted(address,address)": 2,
+  "OwnershipTransferred(address,address)": 2,
+  "BlockedAddressesAdded(address[])": 69,
+  "BlockedAddressesRemoved(address[])": 9
+ },
+ "sanctions list": {
+  "SanctionedAddressesRemoved(address[])": 2,
+  "SanctionedAddressesAdded(address[])": 8
+ },
+ "pause manager": {
+  "RoleGranted(bytes32,address,address)": 6,
+  "RoleRevoked(bytes32,address,address)": 3
+ },
+ "beacon": {
+  "OwnershipTransferred(address,address)": 4
+ }
+}

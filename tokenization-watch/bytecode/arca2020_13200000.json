@@ -1,0 +1,245 @@
+{
+ "block": 13200000,
+ "holders": [
+  {
+   "holder": "0xce369e59654d022a0701eae28e7a9476ce0ab1cb",
+   "balance": 99999.99999999999,
+   "check_to_next_holder": "0: SUCCESS",
+   "transfer_to_next_holder": "ok",
+   "check_to_unlisted": "1: The transfer was restricted due to white list configuration."
+  },
+  {
+   "holder": "0x1d16347017d163c63e2d191da0eb8bafa337788c",
+   "balance": 15000.0,
+   "check_to_next_holder": "0: SUCCESS",
+   "transfer_to_next_holder": "ok",
+   "check_to_unlisted": "1: The transfer was restricted due to white list configuration."
+  },
+  {
+   "holder": "0xd9f3a7f41ce6f2c8f3af650b2b7c886d0925d1fc",
+   "balance": 3120.0,
+   "check_to_next_holder": "0: SUCCESS",
+   "transfer_to_next_holder": "ok",
+   "check_to_unlisted": "1: The transfer was restricted due to white list configuration."
+  },
+  {
+   "holder": "0xa3131b13ad5840ef68ba137caf71a40061e7dbf6",
+   "balance": 1010.0,
+   "check_to_next_holder": "0: SUCCESS",
+   "transfer_to_next_holder": "ok",
+   "check_to_unlisted": "1: The transfer was restricted due to white list configuration."
+  },
+  {
+   "holder": "0x3939cd910f80eb004642b6ee0a9cab2b00b796db",
+   "balance": 1001.0,
+   "check_to_next_holder": "0: SUCCESS",
+   "transfer_to_next_holder": "ok",
+   "check_to_unlisted": "1: The transfer was restricted due to white list configuration."
+  },
+  {
+   "holder": "0x248a954af1aa19bc43bdb0904d3fde785b93dcc2",
+   "balance": 1000.0,
+   "check_to_next_holder": "0: SUCCESS",
+   "transfer_to_next_holder": "ok",
+   "check_to_unlisted": "1: The transfer was restricted due to white list configuration."
+  },
+  {
+   "holder": "0x7fd140395a067515bac11391db439130ca16a454",
+   "balance": 1000.0,
+   "check_to_next_holder": "0: SUCCESS",
+   "transfer_to_next_holder": "ok",
+   "check_to_unlisted": "1: The transfer was restricted due to white list configuration."
+  },
+  {
+   "holder": "0xba10b3ff700fbbd5d06260bc5e6a8af8b6069539",
+   "balance": 1000.0,
+   "check_to_next_holder": "1: The transfer was restricted due to white list configuration.",
+   "transfer_to_next_holder": "revert: The transfer was restricted due to white list configuration.",
+   "check_to_unlisted": "1: The transfer was restricted due to white list configuration."
+  },
+  {
+   "holder": "0x7928ff5faa99746c9daa1fbca2a9f62b5380248a",
+   "balance": 1000.0,
+   "check_to_next_holder": "1: The transfer was restricted due to white list configuration.",
+   "transfer_to_next_holder": "revert: The transfer was restricted due to white list configuration.",
+   "check_to_unlisted": "1: The transfer was restricted due to white list configuration."
+  },
+  {
+   "holder": "0x4fb2c434b1bb91b0ca59f1f48be6cae6aa768e45",
+   "balance": 1000.0,
+   "check_to_next_holder": "1: The transfer was restricted due to white list configuration.",
+   "transfer_to_next_holder": "revert: The transfer was restricted due to white list configuration.",
+   "check_to_unlisted": "1: The transfer was restricted due to white list configuration."
+  },
+  {
+   "holder": "0x22f436622ad134d0c9ac7e1b5061626d21dc9df5",
+   "balance": 1000.0,
+   "check_to_next_holder": "0: SUCCESS",
+   "transfer_to_next_holder": "ok",
+   "check_to_unlisted": "1: The transfer was restricted due to white list configuration."
+  },
+  {
+   "holder": "0xb9cb850c8bd16a62ef3b143d0e192d0b60b15481",
+   "balance": 1000.0,
+   "check_to_next_holder": "0: SUCCESS",
+   "transfer_to_next_holder": "ok",
+   "check_to_unlisted": "1: The transfer was restricted due to white list configuration."
+  },
+  {
+   "holder": "0x417068a2310e01110c894f44496e0d57bec72dd9",
+   "balance": 1000.0,
+   "check_to_next_holder": "1: The transfer was restricted due to white list configuration.",
+   "transfer_to_next_holder": "revert: The transfer was restricted due to white list configuration.",
+   "check_to_unlisted": "1: The transfer was restricted due to white list configuration."
+  },
+  {
+   "holder": "0x768cf7cd4cd89989f3d9115eec7856b7f9ce376c",
+   "balance": 1000.0,
+   "check_to_next_holder": "1: The transfer was restricted due to white list configuration.",
+   "transfer_to_next_holder": "revert: The transfer was restricted due to white list configuration.",
+   "check_to_unlisted": "1: The transfer was restricted due to white list configuration."
+  },
+  {
+   "holder": "0x2a4a52e62cfb16dfb68f391a58ffe13554b8d268",
+   "balance": 1000.0,
+   "check_to_next_holder": "0: SUCCESS",
+   "transfer_to_next_holder": "ok",
+   "check_to_unlisted": "1: The transfer was restricted due to white list configuration."
+  },
+  {
+   "holder": "0xbd52159f39f400da5c15c39c28cb320914b0b62a",
+   "balance": 1000.0,
+   "check_to_next_holder": "0: SUCCESS",
+   "transfer_to_next_holder": "ok",
+   "check_to_unlisted": "1: The transfer was restricted due to white list configuration."
+  },
+  {
+   "holder": "0x61ac041c432ab081e82b010e5bd9e9abb30d1091",
+   "balance": 1000.0,
+   "check_to_next_holder": "0: SUCCESS",
+   "transfer_to_next_holder": "ok",
+   "check_to_unlisted": "1: The transfer was restricted due to white list configuration."
+  },
+  {
+   "holder": "0x494f9cced271b289e469d64cfcc377f9bea7831f",
+   "balance": 500.0,
+   "check_to_next_holder": "0: SUCCESS",
+   "transfer_to_next_holder": "ok",
+   "check_to_unlisted": "1: The transfer was restricted due to white list configuration."
+  }
+ ],
+ "probes": [
+  {
+   "function": "transfer(address,uint256)",
+   "stranger": "revert: The transfer was restricted due to white list configuration.",
+   "holder": "ok",
+   "whitelister": "revert: The transfer was restricted due to white list configuration.",
+   "minter and burner": "revert: ERC20: transfer amount exceeds balance",
+   "owner": "revert: The transfer was restricted due to white list configuration."
+  },
+  {
+   "function": "approve(address,uint256)",
+   "stranger": "ok",
+   "holder": "ok",
+   "whitelister": "ok",
+   "minter and burner": "ok",
+   "owner": "ok"
+  },
+  {
+   "function": "mint(address,uint256)",
+   "stranger": "revert: MinterRole: caller does not have the Minter role",
+   "holder": "revert: MinterRole: caller does not have the Minter role",
+   "whitelister": "revert: MinterRole: caller does not have the Minter role",
+   "minter and burner": "ok",
+   "owner": "revert: MinterRole: caller does not have the Minter role"
+  },
+  {
+   "function": "burn(address,uint256)",
+   "stranger": "revert: BurnerRole: caller does not have the Burner role",
+   "holder": "revert: BurnerRole: caller does not have the Burner role",
+   "whitelister": "revert: BurnerRole: caller does not have the Burner role",
+   "minter and burner": "ok",
+   "owner": "revert: BurnerRole: caller does not have the Burner role"
+  },
+  {
+   "function": "revoke(address,uint256)",
+   "stranger": "revert: RevokerRole: caller does not have the Revoker role",
+   "holder": "revert: RevokerRole: caller does not have the Revoker role",
+   "whitelister": "revert: RevokerRole: caller does not have the Revoker role",
+   "minter and burner": "revert: RevokerRole: caller does not have the Revoker role",
+   "owner": "revert: RevokerRole: caller does not have the Revoker role"
+  },
+  {
+   "function": "pause()",
+   "stranger": "revert: PauserRole: caller does not have the Pauser role",
+   "holder": "revert: PauserRole: caller does not have the Pauser role",
+   "whitelister": "revert: PauserRole: caller does not have the Pauser role",
+   "minter and burner": "revert: PauserRole: caller does not have the Pauser role",
+   "owner": "revert: PauserRole: caller does not have the Pauser role"
+  },
+  {
+   "function": "addToWhitelist(address,uint8)",
+   "stranger": "revert: WhitelisterRole: caller does not have the Whitelister role",
+   "holder": "revert: WhitelisterRole: caller does not have the Whitelister role",
+   "whitelister": "ok",
+   "minter and burner": "ok",
+   "owner": "revert: WhitelisterRole: caller does not have the Whitelister role"
+  },
+  {
+   "function": "removeFromWhitelist(address)",
+   "stranger": "revert: WhitelisterRole: caller does not have the Whitelister role",
+   "holder": "revert: WhitelisterRole: caller does not have the Whitelister role",
+   "whitelister": "ok",
+   "minter and burner": "ok",
+   "owner": "revert: WhitelisterRole: caller does not have the Whitelister role"
+  },
+  {
+   "function": "updateOutboundWhitelistEnabled(uint8,uint8,bool)",
+   "stranger": "revert: WhitelisterRole: caller does not have the Whitelister role",
+   "holder": "revert: WhitelisterRole: caller does not have the Whitelister role",
+   "whitelister": "ok",
+   "minter and burner": "ok",
+   "owner": "revert: WhitelisterRole: caller does not have the Whitelister role"
+  },
+  {
+   "function": "updateWhitelistEnabled(bool)",
+   "stranger": "revert (no message)",
+   "holder": "revert (no message)",
+   "whitelister": "revert (no message)",
+   "minter and burner": "revert (no message)",
+   "owner": "revert (no message)"
+  },
+  {
+   "function": "addOwner(address)",
+   "stranger": "revert: OwnerRole: caller does not have the Owner role",
+   "holder": "revert: OwnerRole: caller does not have the Owner role",
+   "whitelister": "revert: OwnerRole: caller does not have the Owner role",
+   "minter and burner": "revert: OwnerRole: caller does not have the Owner role",
+   "owner": "revert: OwnerRole: caller does not have the Owner role"
+  },
+  {
+   "function": "addMinter(address)",
+   "stranger": "revert: OwnerRole: caller does not have the Owner role",
+   "holder": "revert: OwnerRole: caller does not have the Owner role",
+   "whitelister": "revert: OwnerRole: caller does not have the Owner role",
+   "minter and burner": "revert: OwnerRole: caller does not have the Owner role",
+   "owner": "revert: OwnerRole: caller does not have the Owner role"
+  },
+  {
+   "function": "addRevoker(address)",
+   "stranger": "revert: OwnerRole: caller does not have the Owner role",
+   "holder": "revert: OwnerRole: caller does not have the Owner role",
+   "whitelister": "revert: OwnerRole: caller does not have the Owner role",
+   "minter and burner": "revert: OwnerRole: caller does not have the Owner role",
+   "owner": "revert: OwnerRole: caller does not have the Owner role"
+  },
+  {
+   "function": "updateCodeAddress(address)",
+   "stranger": "revert: OwnerRole: caller does not have the Owner role",
+   "holder": "revert: OwnerRole: caller does not have the Owner role",
+   "whitelister": "revert: OwnerRole: caller does not have the Owner role",
+   "minter and burner": "revert: OwnerRole: caller does not have the Owner role",
+   "owner": "revert: OwnerRole: caller does not have the Owner role"
+  }
+ ]
+}

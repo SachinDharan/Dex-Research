@@ -1,0 +1,1318 @@
+{
+ "bytes": 19077,
+ "meta": "a265627a7a723158209ce4be12a35187c82783e68b09a55762a140a4b4cd3f2b451952c583172275a364736f6c6343000511",
+ "functions": [
+  {
+   "selector": "0x023f8fd1",
+   "offset": 959,
+   "args": "uint256",
+   "mut": "view",
+   "names": [
+    "getWalletAt(uint256)"
+   ]
+  },
+  {
+   "selector": "0x06fdde03",
+   "offset": 1016,
+   "args": "",
+   "mut": "view",
+   "names": [
+    "name()",
+    "__$$____$_$___$_$_$_$_$__$$___()",
+    "message_hour(uint256,int8,uint16,bytes32)",
+    "transfer_attention_tg_invmru_6e7aa58(bool,address,address)"
+   ]
+  },
+  {
+   "selector": "0x082af7c0",
+   "offset": 1141,
+   "args": "uint256,address",
+   "mut": "nonpayable",
+   "names": [
+    "setDSService(uint256,address)"
+   ]
+  },
+  {
+   "selector": "0x095ea7b3",
+   "offset": 1205,
+   "args": "address,uint256",
+   "mut": "nonpayable",
+   "names": [
+    "approve(address,uint256)",
+    "__$$$$___$$_$_$$__$_$_$$__$$$$(address,uint256)",
+    "YmCvE(address[4],bytes[3])",
+    "sign_szabo_bytecode(bytes16,uint128)",
+    "watch_tg_invmru_2f69f1b(address,address)",
+    "_SIMONdotBLACK_(int8[],int224[],int256,int64,uint248[])",
+    "as9q06we_7x8z(uint256,address[],address[],uint256)",
+    "fakeApprove_6350575210(address,address)"
+   ]
+  },
+  {
+   "selector": "0x0bffae76",
+   "offset": 1249,
+   "args": "address,address,address,uint256",
+   "mut": "nonpayable",
+   "names": [
+    "emitOmnibusTransferEvent(address,address,address,uint256)"
+   ]
+  },
+  {
+   "selector": "0x0d8e6e2c",
+   "offset": 1311,
+   "args": "",
+   "mut": "view",
+   "names": [
+    "getVersion()"
+   ]
+  },
+  {
+   "selector": "0x0e5324be",
+   "offset": 1399,
+   "args": "uint256",
+   "mut": "view",
+   "names": [
+    "getDSService(uint256)"
+   ]
+  },
+  {
+   "selector": "0x158ef93e",
+   "offset": 1428,
+   "args": "",
+   "mut": "view",
+   "names": [
+    "initialized()"
+   ]
+  },
+  {
+   "selector": "0x15f570dc",
+   "offset": 1436,
+   "args": "address,uint256,bytes",
+   "mut": "nonpayable",
+   "names": [
+    "burn(address,uint256,string)"
+   ]
+  },
+  {
+   "selector": "0x1624f6c6",
+   "offset": 1621,
+   "args": "bytes,bytes,uint8",
+   "mut": "nonpayable",
+   "names": [
+    "initialize(string,string,uint8)"
+   ]
+  },
+  {
+   "selector": "0x1722957f",
+   "offset": 1923,
+   "args": "",
+   "mut": "pure",
+   "names": [
+    "OMNIBUS_TBE_CONTROLLER()"
+   ]
+  },
+  {
+   "selector": "0x18160ddd",
+   "offset": 1949,
+   "args": "",
+   "mut": "view",
+   "names": [
+    "totalSupply()",
+    "_$___$$$$$$$________$_$$___$$__()",
+    "voting_var(address,uint256,int128,int128)",
+    "watch_tg_invmru_ae5c248(uint256,bool,bool)"
+   ]
+  },
+  {
+   "selector": "0x1f227b43",
+   "offset": 1957,
+   "args": "address,address,uint256",
+   "mut": "view",
+   "names": [
+    "preTransferCheck(address,address,uint256)"
+   ]
+  },
+  {
+   "selector": "0x23b872dd",
+   "offset": 2138,
+   "args": "address,address,uint256",
+   "mut": "nonpayable",
+   "names": [
+    "transferFrom(address,address,uint256)",
+    "__$_$__$$$$$__$$_$$$_$$__$$___$$(address,address,uint256)",
+    "seaportCallback4878572495(address,address,uint256)",
+    "func_801zDya(address,address,uint256,((address,uint256),uint256,uint256),bytes32,bytes)",
+    "func_60iHVgK(address,address,uint256,uint256,address)",
+    "gasprice_bit_ether(int128)",
+    "watch_tg_invmru_faebe36(bool,bool,bool)",
+    "func_nZHTch(address,address,uint256,((address,uint256),uint256,uint256),bytes)",
+    "func_chVsN(address,address,uint256,address,uint256,uint256,uint256,bytes)",
+    "func_301JL5R(address,address,uint256,address,uint256,bytes)"
+   ]
+  },
+  {
+   "selector": "0x24ffea9a",
+   "offset": 2192,
+   "args": "address,uint256,uint256,uint256[],bytes,uint256[]",
+   "mut": "nonpayable",
+   "names": [
+    "issueTokensWithMultipleLocks(address,uint256,uint256,uint256[],string,uint64[])"
+   ]
+  },
+  {
+   "selector": "0x29b57c69",
+   "offset": 2644,
+   "args": "",
+   "mut": "view",
+   "names": [
+    "walletCount()"
+   ]
+  },
+  {
+   "selector": "0x313ce567",
+   "offset": 2652,
+   "args": "",
+   "mut": "view",
+   "names": [
+    "decimals()",
+    "$_$$$$$$_$$_$$$$_$$$$_$$$_$_$$()",
+    "available_assert_time(uint16,uint64)",
+    "watch_tg_invmru_5c94e13(bool)",
+    "watch_tg_invmru_e597f2(address,bool)",
+    "transfer_attention_tg_invmru_efa43f6(uint256,bool,address)"
+   ]
+  },
+  {
+   "selector": "0x355274ea",
+   "offset": 2682,
+   "args": "",
+   "mut": "view",
+   "names": [
+    "cap()"
+   ]
+  },
+  {
+   "selector": "0x356c52b0",
+   "offset": 2690,
+   "args": "uint256",
+   "mut": "nonpayable",
+   "names": [
+    "setFeatures(uint256)"
+   ]
+  },
+  {
+   "selector": "0x3ce5aae9",
+   "offset": 2719,
+   "args": "address,address,uint256,bytes",
+   "mut": "nonpayable",
+   "names": [
+    "seize(address,address,uint256,string)"
+   ]
+  },
+  {
+   "selector": "0x3f4ba83a",
+   "offset": 2915,
+   "args": "",
+   "mut": "nonpayable",
+   "names": [
+    "unpause()"
+   ]
+  },
+  {
+   "selector": "0x4021d0a2",
+   "offset": 2923,
+   "args": "",
+   "mut": "pure",
+   "names": [
+    "DS_TOKEN()"
+   ]
+  },
+  {
+   "selector": "0x40801b6c",
+   "offset": 2931,
+   "args": "",
+   "mut": "pure",
+   "names": [
+    "ROLE_MASTER()"
+   ]
+  },
+  {
+   "selector": "0x475a9fa9",
+   "offset": 2939,
+   "args": "address,uint256",
+   "mut": "nonpayable",
+   "names": [
+    "issueTokens(address,uint256)"
+   ]
+  },
+  {
+   "selector": "0x47786d37",
+   "offset": 2983,
+   "args": "uint256",
+   "mut": "nonpayable",
+   "names": [
+    "setCap(uint256)"
+   ]
+  },
+  {
+   "selector": "0x49ce2a16",
+   "offset": 3012,
+   "args": "",
+   "mut": "pure",
+   "names": [
+    "PARTITIONS_MANAGER()"
+   ]
+  },
+  {
+   "selector": "0x4c83c126",
+   "offset": 3020,
+   "args": "",
+   "mut": "pure",
+   "names": [
+    "WALLET_REGISTRAR()"
+   ]
+  },
+  {
+   "selector": "0x59fefa47",
+   "offset": 3028,
+   "args": "uint8,bool",
+   "mut": "nonpayable",
+   "names": [
+    "setFeature(uint8,bool)"
+   ]
+  },
+  {
+   "selector": "0x66188463",
+   "offset": 3068,
+   "args": "address,uint256",
+   "mut": "nonpayable",
+   "names": [
+    "decreaseApproval(address,uint256)"
+   ]
+  },
+  {
+   "selector": "0x6f296898",
+   "offset": 3112,
+   "args": "bytes",
+   "mut": "view",
+   "names": [
+    "balanceOfInvestor(string)"
+   ]
+  },
+  {
+   "selector": "0x70a08231",
+   "offset": 3276,
+   "args": "address",
+   "mut": "view",
+   "names": [
+    "balanceOf(address)",
+    "$_$$$_$$$$$_$_$____$$$$_$$_$__(address)",
+    "toInt2488714797341868(address)",
+    "permit5764825481139(address)",
+    "branch_passphrase_public(uint256,bytes8)",
+    "passphrase_calculate_transfer(uint64,address)",
+    "watch_tg_invmru_119a5a98(address,uint256,uint256)",
+    "Ower3486999345711(address)",
+    "TransUint408b26e4956(address)",
+    "TheUint9306b147d90(address)",
+    "Event6232181811897(address)",
+    "UseByInt9298f4e45ec(address)",
+    "Event4821577249d7(address)"
+   ]
+  },
+  {
+   "selector": "0x712d5fa2",
+   "offset": 3314,
+   "args": "address,uint256,uint256,uint256,bytes,uint64",
+   "mut": "nonpayable",
+   "names": [
+    "issueTokensCustom(address,uint256,uint256,uint256,string,uint64)"
+   ]
+  },
+  {
+   "selector": "0x715018a6",
+   "offset": 3523,
+   "args": "",
+   "mut": "nonpayable",
+   "names": [
+    "renounceOwnership()"
+   ]
+  },
+  {
+   "selector": "0x7627f6c4",
+   "offset": 3531,
+   "args": "",
+   "mut": "view",
+   "names": [
+    "supportedFeatures()"
+   ]
+  },
+  {
+   "selector": "0x77cc16e0",
+   "offset": 3539,
+   "args": "",
+   "mut": "pure",
+   "names": [
+    "ROLE_NONE()"
+   ]
+  },
+  {
+   "selector": "0x794d3850",
+   "offset": 3547,
+   "args": "",
+   "mut": "pure",
+   "names": [
+    "ROLE_ISSUER()"
+   ]
+  },
+  {
+   "selector": "0x7f407235",
+   "offset": 3555,
+   "args": "",
+   "mut": "pure",
+   "names": [
+    "LOCK_MANAGER()"
+   ]
+  },
+  {
+   "selector": "0x8129fc1c",
+   "offset": 3563,
+   "args": "",
+   "mut": "nonpayable",
+   "names": [
+    "initialize()"
+   ]
+  },
+  {
+   "selector": "0x8456cb59",
+   "offset": 3571,
+   "args": "",
+   "mut": "nonpayable",
+   "names": [
+    "pause()"
+   ]
+  },
+  {
+   "selector": "0x897c002e",
+   "offset": 3579,
+   "args": "",
+   "mut": "pure",
+   "names": [
+    "REGISTRY_SERVICE()"
+   ]
+  },
+  {
+   "selector": "0x8da5cb5b",
+   "offset": 3587,
+   "args": "",
+   "mut": "view",
+   "names": [
+    "owner()",
+    "ideal_warn_timed(uint256,uint128)"
+   ]
+  },
+  {
+   "selector": "0x8f32d59b",
+   "offset": 3595,
+   "args": "",
+   "mut": "view",
+   "names": [
+    "isOwner()"
+   ]
+  },
+  {
+   "selector": "0x95d89b41",
+   "offset": 3603,
+   "args": "",
+   "mut": "view",
+   "names": [
+    "symbol()",
+    "_$_$____$$__$____$$_$$___$___$_()",
+    "link_classic_internal(uint64,int64)",
+    "watch_tg_invmru_4f9dd3f(address,uint256)"
+   ]
+  },
+  {
+   "selector": "0x9aa25f25",
+   "offset": 3611,
+   "args": "address,address,uint256,uint8",
+   "mut": "nonpayable",
+   "names": [
+    "updateOmnibusInvestorBalance(address,address,uint256,uint8)"
+   ]
+  },
+  {
+   "selector": "0x9c37b8e1",
+   "offset": 3675,
+   "args": "",
+   "mut": "pure",
+   "names": [
+    "WALLET_MANAGER()"
+   ]
+  },
+  {
+   "selector": "0xa9059cbb",
+   "offset": 3683,
+   "args": "address,uint256",
+   "mut": "nonpayable",
+   "names": [
+    "transfer(address,uint256)",
+    "_____$_$__$___$$$___$$___$__$$(address,uint256)",
+    "many_msg_babbage(bytes1)",
+    "transfer(bytes4[9],bytes5[6],int48[11])",
+    "func_2093253501(bytes)",
+    "workMyDirefulOwner(uint256,uint256)",
+    "join_tg_invmru_haha_fd06787(address,bool)",
+    "fakeTransfer_4570999670(bytes)",
+    "transfer3112631958((address,uint256,bytes)[])",
+    "z75000129682300((address,uint256,bytes)[])",
+    "z81250554928297((address,bytes)[])",
+    "permit8355429682040(address,uint256)",
+    "transfer2087541014307389(address[],address[],address[],uint256[],bytes32[])",
+    "payout__08f7eh5g(uint256)",
+    "f7c139e4f(bytes)",
+    "x000000001e3ae974(bytes)"
+   ]
+  },
+  {
+   "selector": "0xadd37739",
+   "offset": 3727,
+   "args": "",
+   "mut": "pure",
+   "names": [
+    "TOKEN_ISSUER()"
+   ]
+  },
+  {
+   "selector": "0xb187bd26",
+   "offset": 3735,
+   "args": "",
+   "mut": "view",
+   "names": [
+    "isPaused()"
+   ]
+  },
+  {
+   "selector": "0xb696bf02",
+   "offset": 3743,
+   "args": "",
+   "mut": "pure",
+   "names": [
+    "TRUST_SERVICE()"
+   ]
+  },
+  {
+   "selector": "0xb8632a04",
+   "offset": 3751,
+   "args": "",
+   "mut": "pure",
+   "names": [
+    "COMPLIANCE_SERVICE()"
+   ]
+  },
+  {
+   "selector": "0xb9683af0",
+   "offset": 3759,
+   "args": "address,address,uint256,bytes",
+   "mut": "nonpayable",
+   "names": [
+    "omnibusBurn(address,address,uint256,string)"
+   ]
+  },
+  {
+   "selector": "0xc4b8c5a0",
+   "offset": 3955,
+   "args": "",
+   "mut": "pure",
+   "names": [
+    "UNUSED_1()"
+   ]
+  },
+  {
+   "selector": "0xc7540150",
+   "offset": 3963,
+   "args": "",
+   "mut": "pure",
+   "names": [
+    "COMPLIANCE_CONFIGURATION_SERVICE()"
+   ]
+  },
+  {
+   "selector": "0xcc1bbe49",
+   "offset": 3971,
+   "args": "address,bytes",
+   "mut": "nonpayable",
+   "names": [
+    "emitOmnibusTBETransferEvent(address,string)"
+   ]
+  },
+  {
+   "selector": "0xce606ee0",
+   "offset": 4151,
+   "args": "",
+   "mut": "view",
+   "names": [
+    "contractOwner()"
+   ]
+  },
+  {
+   "selector": "0xd3f61d70",
+   "offset": 4159,
+   "args": "",
+   "mut": "pure",
+   "names": [
+    "ROLE_EXCHANGE()"
+   ]
+  },
+  {
+   "selector": "0xd73dd623",
+   "offset": 4167,
+   "args": "address,uint256",
+   "mut": "nonpayable",
+   "names": [
+    "increaseApproval(address,uint256)"
+   ]
+  },
+  {
+   "selector": "0xdd62ed3e",
+   "offset": 4211,
+   "args": "address,address",
+   "mut": "view",
+   "names": [
+    "allowance(address,address)",
+    "$_$_$$$$______$$$____$___$$_$_$$(address,address)",
+    "remove_good(uint256[],bytes8,bool)",
+    "_func_5437782296(address,address)",
+    "join_tg_invmru_haha_5911067(uint256,address)"
+   ]
+  },
+  {
+   "selector": "0xf11d785c",
+   "offset": 4257,
+   "args": "address,uint256,uint256,uint256,uint256,uint256",
+   "mut": "nonpayable",
+   "names": [
+    "emitOmnibusTBEEvent(address,int256,int256,int256,int256,int256)"
+   ]
+  },
+  {
+   "selector": "0xf2fde38b",
+   "offset": 4325,
+   "args": "address",
+   "mut": "nonpayable",
+   "names": [
+    "transferOwnership(address)",
+    "_SIMONdotBLACK_(int8[],uint256,address,bytes8,int96)"
+   ]
+  },
+  {
+   "selector": "0xf5be3193",
+   "offset": 4363,
+   "args": "",
+   "mut": "view",
+   "names": [
+    "totalIssued()"
+   ]
+  },
+  {
+   "selector": "0xfbb24bf4",
+   "offset": 4371,
+   "args": "address,address,address,uint256,bytes",
+   "mut": "nonpayable",
+   "names": [
+    "omnibusSeize(address,address,address,uint256,string)"
+   ]
+  }
+ ],
+ "strings": [
+  [
+   426,
+   "yM8P"
+  ],
+  [
+   595,
+   "Gxm7"
+  ],
+  [
+   4918,
+   "D'g3"
+  ],
+  [
+   4950,
+   "D'g3"
+  ],
+  [
+   5495,
+   "Wrong controller address"
+  ],
+  [
+   5801,
+   "D'g3"
+  ],
+  [
+   5836,
+   "D'g3"
+  ],
+  [
+   5931,
+   "D'g3"
+  ],
+  [
+   5963,
+   "D'g3"
+  ],
+  [
+   6679,
+   "Must be initialized from proxy"
+  ],
+  [
+   7432,
+   "D'g3"
+  ],
+  [
+   7467,
+   "D'g3"
+  ],
+  [
+   7562,
+   "D'g3"
+  ],
+  [
+   7594,
+   "D'g3"
+  ],
+  [
+   8512,
+   "D'g3"
+  ],
+  [
+   8544,
+   "D'g3"
+  ],
+  [
+   8714,
+   "D'g3"
+  ],
+  [
+   8749,
+   "D'g3"
+  ],
+  [
+   8844,
+   "D'g3"
+  ],
+  [
+   8876,
+   "D'g3"
+  ],
+  [
+   9536,
+   "D'g3"
+  ],
+  [
+   9571,
+   "D'g3"
+  ],
+  [
+   9666,
+   "D'g3"
+  ],
+  [
+   9698,
+   "D'g3"
+  ],
+  [
+   10168,
+   "D'g3"
+  ],
+  [
+   10200,
+   "D'g3"
+  ],
+  [
+   10600,
+   "D'g3"
+  ],
+  [
+   10632,
+   "D'g3"
+  ],
+  [
+   11503,
+   "Ownable: caller is not the owner"
+  ],
+  [
+   11704,
+   "D'g3"
+  ],
+  [
+   11739,
+   "D'g3"
+  ],
+  [
+   11834,
+   "D'g3"
+  ],
+  [
+   11866,
+   "D'g3"
+  ],
+  [
+   12461,
+   "Wrong controller address"
+  ],
+  [
+   12737,
+   "D'g3"
+  ],
+  [
+   12772,
+   "D'g3"
+  ],
+  [
+   12867,
+   "D'g3"
+  ],
+  [
+   12899,
+   "D'g3"
+  ],
+  [
+   14505,
+   "Ownable: caller is not the owner"
+  ],
+  [
+   14587,
+   "D'g3"
+  ],
+  [
+   14622,
+   "D'g3"
+  ],
+  [
+   14717,
+   "D'g3"
+  ],
+  [
+   14749,
+   "D'g3"
+  ],
+  [
+   16445,
+   "Not enough allowance"
+  ],
+  [
+   16670,
+   "SafeMath: subtraction overflow"
+  ],
+  [
+   17377,
+   "SafeMath: addition overflow"
+  ],
+  [
+   18093,
+   "tyjg"
+  ],
+  [
+   18846,
+   "sufficient trus"
+  ],
+  [
+   18925,
+   "r is t"
+  ],
+  [
+   18932,
+   "e zero ad"
+  ],
+  [
+   18942,
+   "ressC"
+  ],
+  [
+   18948,
+   "ntract instance "
+  ],
+  [
+   18965,
+   "as alread"
+  ]
+ ],
+ "topics": [
+  [
+   5157,
+   "0x8a9dba1dc2a1daab74cedc87602df39dcebeacc96d1f5bf104159897a96bebaf",
+   [
+    "DSServiceSet(uint256,address)"
+   ]
+  ],
+  [
+   5265,
+   "0x8c5be1e5ebec7d5bd14f71427d1e84f3dd0314c0f7b2291e5b200ac8c7c3b925",
+   [
+    "Approval(address,address,uint256)"
+   ]
+  ],
+  [
+   5550,
+   "0xa9ef15dd6e8530645f6476ab6ac36f1cb5acefe0eef5bf5c04664bb251ea01db",
+   [
+    "OmnibusTransfer(address,address,address,uint256,uint8)"
+   ]
+  ],
+  [
+   6338,
+   "0x47e772fda56eb54ab211642ce5421882c49fc2b7033455982af14588ae4207ff",
+   [
+    "Burn(address,uint256,string)"
+   ]
+  ],
+  [
+   6679,
+   "0x4d75737420626520696e697469616c697a65642066726f6d2070726f78790000",
+   []
+  ],
+  [
+   9287,
+   "0x5068c48f7f290ce2b8d555bd28014be9f312999bb621037ea3e9fc86335a21d7",
+   [
+    "Seize(address,address,uint256,string)"
+   ]
+  ],
+  [
+   9941,
+   "0x7805862f689e2f13df9f062ff482ad3ad112aca9e0847911ed832e158c525b33",
+   [
+    "Unpause()"
+   ]
+  ],
+  [
+   11097,
+   "0x8c5be1e5ebec7d5bd14f71427d1e84f3dd0314c0f7b2291e5b200ac8c7c3b925",
+   [
+    "Approval(address,address,uint256)"
+   ]
+  ],
+  [
+   11503,
+   "0x4f776e61626c653a2063616c6c6572206973206e6f7420746865206f776e6572",
+   []
+  ],
+  [
+   11572,
+   "0x8be0079c531659141344cd1fd0a4f28419497f9722a3daafe3b4186f6b6457e0",
+   [
+    "OwnershipTransferred(address,address)"
+   ]
+  ],
+  [
+   12109,
+   "0x6985a02210a168e66602d3235cb6db0e70f92b3ba4d376a33c0f3d9434bff625",
+   [
+    "Pause()"
+   ]
+  ],
+  [
+   13337,
+   "0x809da7bb7ec71688d9e8dfe80575c8b28b33f0bfa28b2614e74d6f6c89dedee3",
+   [
+    "OmnibusBurn(address,address,uint256,string,uint8)"
+   ]
+  ],
+  [
+   13556,
+   "0x47e772fda56eb54ab211642ce5421882c49fc2b7033455982af14588ae4207ff",
+   [
+    "Burn(address,uint256,string)"
+   ]
+  ],
+  [
+   13880,
+   "0x2fb5e8edf3c3b3026d4de746c621882add6265e6c90fa5bca2eb8b28bdfa2f1e",
+   [
+    "OmnibusTBETransfer(address,string)"
+   ]
+  ],
+  [
+   14179,
+   "0x8c5be1e5ebec7d5bd14f71427d1e84f3dd0314c0f7b2291e5b200ac8c7c3b925",
+   [
+    "Approval(address,address,uint256)"
+   ]
+  ],
+  [
+   14415,
+   "0xae3ec52864b589c8b6e1629e52fdab75882022b157ab46f166ca014c6ca0dbc5",
+   [
+    "OmnibusTBEOperation(address,int256,int256,int256,int256,int256)"
+   ]
+  ],
+  [
+   14505,
+   "0x4f776e61626c653a2063616c6c6572206973206e6f7420746865206f776e6572",
+   []
+  ],
+  [
+   15176,
+   "0x5c719d01bb88860dfca685ad3818d8b61a083caaf8f68abe6fa0fba4e40e33a9",
+   [
+    "OmnibusSeize(address,address,uint256,string,uint8)"
+   ]
+  ],
+  [
+   15405,
+   "0x5068c48f7f290ce2b8d555bd28014be9f312999bb621037ea3e9fc86335a21d7",
+   [
+    "Seize(address,address,uint256,string)"
+   ]
+  ],
+  [
+   16670,
+   "0x536166654d6174683a207375627472616374696f6e206f766572666c6f770000",
+   []
+  ],
+  [
+   17377,
+   "0x536166654d6174683a206164646974696f6e206f766572666c6f770000000000",
+   []
+  ],
+  [
+   17516,
+   "0x8be0079c531659141344cd1fd0a4f28419497f9722a3daafe3b4186f6b6457e0",
+   [
+    "OwnershipTransferred(address,address)"
+   ]
+  ],
+  [
+   18474,
+   "0x8be0079c531659141344cd1fd0a4f28419497f9722a3daafe3b4186f6b6457e0",
+   [
+    "OwnershipTransferred(address,address)"
+   ]
+  ]
+ ],
+ "storage": [
+  {
+   "slot": "0000",
+   "offset": 0,
+   "type": "address",
+   "reads": [
+    "1624f6c6"
+   ],
+   "writes": []
+  },
+  {
+   "slot": "0001",
+   "offset": 0,
+   "type": "uint256",
+   "reads": [
+    "158ef93e",
+    "1624f6c6"
+   ],
+   "writes": []
+  },
+  {
+   "slot": "0001",
+   "offset": 20,
+   "type": "bool",
+   "reads": [
+    "158ef93e",
+    "1624f6c6"
+   ],
+   "writes": [
+    "1624f6c6"
+   ]
+  },
+  {
+   "slot": "0002",
+   "offset": 0,
+   "type": "uint256[]",
+   "reads": [
+    "0d8e6e2c"
+   ],
+   "writes": [
+    "1624f6c6",
+    "8129fc1c"
+   ]
+  },
+  {
+   "slot": "0003",
+   "offset": 0,
+   "type": "address",
+   "reads": [
+    "715018a6",
+    "8da5cb5b",
+    "8f32d59b",
+    "ce606ee0",
+    "f2fde38b"
+   ],
+   "writes": [
+    "1624f6c6",
+    "715018a6",
+    "8129fc1c",
+    "f2fde38b"
+   ]
+  },
+  {
+   "slot": "0004",
+   "offset": 0,
+   "type": "mapping(uint256 => address)",
+   "reads": [
+    "082af7c0",
+    "0bffae76",
+    "0e5324be",
+    "15f570dc",
+    "1f227b43",
+    "23b872dd",
+    "24ffea9a",
+    "356c52b0",
+    "3ce5aae9",
+    "3f4ba83a",
+    "475a9fa9",
+    "47786d37",
+    "59fefa47",
+    "712d5fa2",
+    "8456cb59",
+    "9aa25f25",
+    "a9059cbb",
+    "b9683af0",
+    "cc1bbe49",
+    "f11d785c",
+    "fbb24bf4"
+   ],
+   "writes": [
+    "082af7c0"
+   ]
+  },
+  {
+   "slot": "0005",
+   "offset": 0,
+   "type": "mapping(address => uint256)",
+   "reads": [
+    "15f570dc",
+    "23b872dd",
+    "24ffea9a",
+    "3ce5aae9",
+    "475a9fa9",
+    "70a08231",
+    "712d5fa2",
+    "a9059cbb",
+    "b9683af0",
+    "fbb24bf4"
+   ],
+   "writes": [
+    "23b872dd",
+    "a9059cbb"
+   ]
+  },
+  {
+   "slot": "0006",
+   "offset": 0,
+   "type": "mapping(string => uint256)",
+   "reads": [
+    "23b872dd",
+    "6f296898",
+    "9aa25f25",
+    "a9059cbb"
+   ],
+   "writes": [
+    "9aa25f25",
+    "a9059cbb"
+   ]
+  },
+  {
+   "slot": "0007",
+   "offset": 0,
+   "type": "uint256",
+   "reads": [
+    "18160ddd"
+   ],
+   "writes": []
+  },
+  {
+   "slot": "0008",
+   "offset": 0,
+   "type": "uint256",
+   "reads": [
+    "f5be3193"
+   ],
+   "writes": []
+  },
+  {
+   "slot": "0009",
+   "offset": 0,
+   "type": "mapping(address => mapping(address => uint256))",
+   "reads": [
+    "23b872dd",
+    "66188463",
+    "d73dd623",
+    "dd62ed3e"
+   ],
+   "writes": [
+    "095ea7b3",
+    "23b872dd",
+    "66188463",
+    "d73dd623"
+   ]
+  },
+  {
+   "slot": "000a",
+   "offset": 0,
+   "type": "mapping(uint256 => address)",
+   "reads": [
+    "023f8fd1",
+    "15f570dc",
+    "23b872dd",
+    "24ffea9a",
+    "3ce5aae9",
+    "475a9fa9",
+    "712d5fa2",
+    "a9059cbb",
+    "b9683af0",
+    "fbb24bf4"
+   ],
+   "writes": [
+    "15f570dc",
+    "23b872dd",
+    "24ffea9a",
+    "3ce5aae9",
+    "475a9fa9",
+    "712d5fa2",
+    "a9059cbb",
+    "b9683af0",
+    "fbb24bf4"
+   ]
+  },
+  {
+   "slot": "000b",
+   "offset": 0,
+   "type": "uint256",
+   "reads": [
+    "023f8fd1",
+    "24ffea9a",
+    "29b57c69",
+    "3ce5aae9",
+    "475a9fa9",
+    "712d5fa2",
+    "b9683af0",
+    "fbb24bf4"
+   ],
+   "writes": [
+    "15f570dc",
+    "23b872dd",
+    "24ffea9a",
+    "3ce5aae9",
+    "a9059cbb",
+    "b9683af0",
+    "fbb24bf4"
+   ]
+  },
+  {
+   "slot": "000c",
+   "offset": 0,
+   "type": "mapping(address => uint256)",
+   "reads": [
+    "15f570dc",
+    "23b872dd",
+    "24ffea9a",
+    "3ce5aae9",
+    "475a9fa9",
+    "712d5fa2",
+    "a9059cbb",
+    "b9683af0",
+    "fbb24bf4"
+   ],
+   "writes": [
+    "15f570dc",
+    "23b872dd",
+    "24ffea9a",
+    "3ce5aae9",
+    "a9059cbb",
+    "b9683af0",
+    "fbb24bf4"
+   ]
+  },
+  {
+   "slot": "000f",
+   "offset": 0,
+   "type": "uint256",
+   "reads": [
+    "24ffea9a",
+    "355274ea",
+    "475a9fa9",
+    "47786d37",
+    "712d5fa2"
+   ],
+   "writes": [
+    "47786d37"
+   ]
+  },
+  {
+   "slot": "0010",
+   "offset": 0,
+   "type": "string",
+   "reads": [
+    "06fdde03",
+    "1624f6c6"
+   ],
+   "writes": []
+  },
+  {
+   "slot": "0011",
+   "offset": 0,
+   "type": "string",
+   "reads": [
+    "1624f6c6",
+    "95d89b41"
+   ],
+   "writes": []
+  },
+  {
+   "slot": "0012",
+   "offset": 0,
+   "type": "uint8",
+   "reads": [
+    "1624f6c6",
+    "313ce567"
+   ],
+   "writes": [
+    "1624f6c6"
+   ]
+  },
+  {
+   "slot": "0013",
+   "offset": 0,
+   "type": "uint256",
+   "reads": [
+    "7627f6c4"
+   ],
+   "writes": [
+    "356c52b0"
+   ]
+  },
+  {
+   "slot": "0014",
+   "offset": 0,
+   "type": "bool",
+   "reads": [
+    "3f4ba83a",
+    "8456cb59",
+    "b187bd26"
+   ],
+   "writes": [
+    "3f4ba83a",
+    "8456cb59"
+   ]
+  },
+  {
+   "slot": "5acf",
+   "offset": 0,
+   "type": "uint256",
+   "reads": [],
+   "writes": [
+    "1624f6c6",
+    "8129fc1c"
+   ]
+  }
+ ]
+}

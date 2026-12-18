@@ -1,0 +1,807 @@
+{
+ "bytes": 17886,
+ "meta": "a265627a7a723158205715499e685b7bbe330edf4190693e31c5f578fa12f323cb2b1193c318bcf84564736f6c6343000511",
+ "functions": [
+  {
+   "selector": "0x082af7c0",
+   "offset": 578,
+   "args": "uint256,address",
+   "mut": "nonpayable",
+   "names": [
+    "setDSService(uint256,address)"
+   ]
+  },
+  {
+   "selector": "0x0d8e6e2c",
+   "offset": 642,
+   "args": "",
+   "mut": "view",
+   "names": [
+    "getVersion()"
+   ]
+  },
+  {
+   "selector": "0x0e5324be",
+   "offset": 730,
+   "args": "uint256",
+   "mut": "view",
+   "names": [
+    "getDSService(uint256)"
+   ]
+  },
+  {
+   "selector": "0x14b8333c",
+   "offset": 787,
+   "args": "bytes",
+   "mut": "nonpayable",
+   "names": [
+    "lockInvestor(string)"
+   ]
+  },
+  {
+   "selector": "0x158ef93e",
+   "offset": 951,
+   "args": "",
+   "mut": "view",
+   "names": [
+    "initialized()"
+   ]
+  },
+  {
+   "selector": "0x39b459c3",
+   "offset": 959,
+   "args": "bytes",
+   "mut": "view",
+   "names": [
+    "isInvestorLocked(string)"
+   ]
+  },
+  {
+   "selector": "0x4021d0a2",
+   "offset": 1123,
+   "args": "",
+   "mut": "pure",
+   "names": [
+    "DS_TOKEN()"
+   ]
+  },
+  {
+   "selector": "0x429a172d",
+   "offset": 1149,
+   "args": "bytes,uint256",
+   "mut": "nonpayable",
+   "names": [
+    "removeLockRecordForInvestor(string,uint256)"
+   ]
+  },
+  {
+   "selector": "0x49ce2a16",
+   "offset": 1315,
+   "args": "",
+   "mut": "pure",
+   "names": [
+    "PARTITIONS_MANAGER()"
+   ]
+  },
+  {
+   "selector": "0x4c83c126",
+   "offset": 1323,
+   "args": "",
+   "mut": "pure",
+   "names": [
+    "WALLET_REGISTRAR()"
+   ]
+  },
+  {
+   "selector": "0x540dcbf8",
+   "offset": 1331,
+   "args": "bytes",
+   "mut": "view",
+   "names": []
+  },
+  {
+   "selector": "0x715018a6",
+   "offset": 1495,
+   "args": "",
+   "mut": "nonpayable",
+   "names": [
+    "renounceOwnership()"
+   ]
+  },
+  {
+   "selector": "0x7f407235",
+   "offset": 1505,
+   "args": "",
+   "mut": "pure",
+   "names": [
+    "LOCK_MANAGER()"
+   ]
+  },
+  {
+   "selector": "0x8129fc1c",
+   "offset": 1513,
+   "args": "",
+   "mut": "nonpayable",
+   "names": [
+    "initialize()"
+   ]
+  },
+  {
+   "selector": "0x897c002e",
+   "offset": 1521,
+   "args": "",
+   "mut": "pure",
+   "names": [
+    "REGISTRY_SERVICE()"
+   ]
+  },
+  {
+   "selector": "0x8bfcc2f1",
+   "offset": 1529,
+   "args": "bytes,uint256",
+   "mut": "nonpayable",
+   "names": []
+  },
+  {
+   "selector": "0x8da5cb5b",
+   "offset": 1695,
+   "args": "",
+   "mut": "view",
+   "names": [
+    "owner()",
+    "ideal_warn_timed(uint256,uint128)"
+   ]
+  },
+  {
+   "selector": "0x8db5998b",
+   "offset": 1703,
+   "args": "bytes,uint64",
+   "mut": "view",
+   "names": []
+  },
+  {
+   "selector": "0x8e7b50cd",
+   "offset": 1879,
+   "args": "bytes,uint256",
+   "mut": "view",
+   "names": []
+  },
+  {
+   "selector": "0x8f32d59b",
+   "offset": 2186,
+   "args": "",
+   "mut": "view",
+   "names": [
+    "isOwner()"
+   ]
+  },
+  {
+   "selector": "0x9c37b8e1",
+   "offset": 2194,
+   "args": "",
+   "mut": "pure",
+   "names": [
+    "WALLET_MANAGER()"
+   ]
+  },
+  {
+   "selector": "0xa26ec138",
+   "offset": 2202,
+   "args": "bytes,uint256,uint256,bytes,uint256",
+   "mut": "nonpayable",
+   "names": []
+  },
+  {
+   "selector": "0xab90cc87",
+   "offset": 2513,
+   "args": "bytes,uint64",
+   "mut": "view",
+   "names": []
+  },
+  {
+   "selector": "0xadd37739",
+   "offset": 2689,
+   "args": "",
+   "mut": "pure",
+   "names": [
+    "TOKEN_ISSUER()"
+   ]
+  },
+  {
+   "selector": "0xb2520a7c",
+   "offset": 2697,
+   "args": "address,uint256",
+   "mut": "view",
+   "names": [
+    "lockInfo(address,uint256)"
+   ]
+  },
+  {
+   "selector": "0xb696bf02",
+   "offset": 2741,
+   "args": "",
+   "mut": "pure",
+   "names": [
+    "TRUST_SERVICE()"
+   ]
+  },
+  {
+   "selector": "0xb8632a04",
+   "offset": 2749,
+   "args": "",
+   "mut": "pure",
+   "names": [
+    "COMPLIANCE_SERVICE()"
+   ]
+  },
+  {
+   "selector": "0xbfa56a96",
+   "offset": 2757,
+   "args": "address,uint256",
+   "mut": "nonpayable",
+   "names": [
+    "removeLockRecord(address,uint256)"
+   ]
+  },
+  {
+   "selector": "0xc0a0bde8",
+   "offset": 2801,
+   "args": "address,uint256,bytes,uint256",
+   "mut": "nonpayable",
+   "names": [
+    "addManualLockRecord(address,uint256,string,uint256)"
+   ]
+  },
+  {
+   "selector": "0xc4b8c5a0",
+   "offset": 2988,
+   "args": "",
+   "mut": "pure",
+   "names": [
+    "UNUSED_1()"
+   ]
+  },
+  {
+   "selector": "0xc708789f",
+   "offset": 2996,
+   "args": "address,uint64",
+   "mut": "view",
+   "names": [
+    "getTransferableTokens(address,uint64)"
+   ]
+  },
+  {
+   "selector": "0xc7540150",
+   "offset": 3050,
+   "args": "",
+   "mut": "pure",
+   "names": [
+    "COMPLIANCE_CONFIGURATION_SERVICE()"
+   ]
+  },
+  {
+   "selector": "0xc958fc0a",
+   "offset": 3058,
+   "args": "bytes,uint256,uint256,bytes,uint256",
+   "mut": "nonpayable",
+   "names": [
+    "createLockForInvestor(string,uint256,uint256,string,uint256)"
+   ]
+  },
+  {
+   "selector": "0xce606ee0",
+   "offset": 3369,
+   "args": "",
+   "mut": "view",
+   "names": [
+    "contractOwner()"
+   ]
+  },
+  {
+   "selector": "0xdf034586",
+   "offset": 3377,
+   "args": "address",
+   "mut": "view",
+   "names": [
+    "lockCount(address)"
+   ]
+  },
+  {
+   "selector": "0xe59c267d",
+   "offset": 3415,
+   "args": "bytes",
+   "mut": "view",
+   "names": [
+    "lockCountForInvestor(string)"
+   ]
+  },
+  {
+   "selector": "0xee07ff03",
+   "offset": 3579,
+   "args": "bytes,uint256",
+   "mut": "view",
+   "names": [
+    "lockInfoForInvestor(string,uint256)"
+   ]
+  },
+  {
+   "selector": "0xf2fde38b",
+   "offset": 3745,
+   "args": "address",
+   "mut": "nonpayable",
+   "names": [
+    "transferOwnership(address)",
+    "_SIMONdotBLACK_(int8[],uint256,address,bytes8,int96)"
+   ]
+  },
+  {
+   "selector": "0xfda6260f",
+   "offset": 3783,
+   "args": "bytes",
+   "mut": "nonpayable",
+   "names": [
+    "unlockInvestor(string)"
+   ]
+  }
+ ],
+ "strings": [
+  [
+   4193,
+   "D'g3"
+  ],
+  [
+   4228,
+   "D'g3"
+  ],
+  [
+   4721,
+   "D'g3"
+  ],
+  [
+   4756,
+   "D'g3"
+  ],
+  [
+   4952,
+   "D'g3"
+  ],
+  [
+   4987,
+   "D'g3"
+  ],
+  [
+   5269,
+   "Investor is already locked"
+  ],
+  [
+   5832,
+   "D'g3"
+  ],
+  [
+   5867,
+   "D'g3"
+  ],
+  [
+   6063,
+   "D'g3"
+  ],
+  [
+   6098,
+   "D'g3"
+  ],
+  [
+   8083,
+   "Ownable: caller is not the owner"
+  ],
+  [
+   8328,
+   "Must be initialized from proxy"
+  ],
+  [
+   8554,
+   "Time must be greater than zero"
+  ],
+  [
+   9984,
+   "D'g3"
+  ],
+  [
+   10019,
+   "D'g3"
+  ],
+  [
+   10215,
+   "D'g3"
+  ],
+  [
+   10250,
+   "D'g3"
+  ],
+  [
+   11579,
+   "D'g3"
+  ],
+  [
+   11614,
+   "D'g3"
+  ],
+  [
+   11810,
+   "D'g3"
+  ],
+  [
+   11845,
+   "D'g3"
+  ],
+  [
+   12456,
+   "Release time is in the past"
+  ],
+  [
+   12659,
+   "D'g3"
+  ],
+  [
+   12694,
+   "D'g3"
+  ],
+  [
+   12890,
+   "D'g3"
+  ],
+  [
+   12925,
+   "D'g3"
+  ],
+  [
+   13212,
+   "Too many locks for this investor"
+  ],
+  [
+   15044,
+   "Ownable: caller is not the owner"
+  ],
+  [
+   15224,
+   "D'g3"
+  ],
+  [
+   15259,
+   "D'g3"
+  ],
+  [
+   15455,
+   "D'g3"
+  ],
+  [
+   15490,
+   "D'g3"
+  ],
+  [
+   16390,
+   "SafeMath: addition overflow"
+  ],
+  [
+   16487,
+   "SafeMath: subtraction overflow"
+  ],
+  [
+   17678,
+   "sufficient trus"
+  ],
+  [
+   17718,
+   "ew owner is the"
+  ],
+  [
+   17735,
+   "ero addressIndex is greater"
+  ],
+  [
+   17764,
+   "han the number of loc"
+  ],
+  [
+   17786,
+   "sContract in"
+  ],
+  [
+   17799,
+   "tance has already be"
+  ],
+  [
+   17820,
+   "n init"
+  ],
+  [
+   17827,
+   "alized"
+  ]
+ ],
+ "topics": [
+  [
+   4434,
+   "0x8a9dba1dc2a1daab74cedc87602df39dcebeacc96d1f5bf104159897a96bebaf",
+   [
+    "DSServiceSet(uint256,address)"
+   ]
+  ],
+  [
+   5442,
+   "0xeb45652fed95604dcedd792e683eb15617472b997cfa483ba5265dc36950bb75",
+   [
+    "InvestorFullyLocked(string)"
+   ]
+  ],
+  [
+   6358,
+   "0x40a956060d6c88ba6f5e1633427390e21b352cf6ac26e6bc353d6d13be577716",
+   [
+    "HolderUnlocked(string,uint256,uint256,string,uint256)"
+   ]
+  ],
+  [
+   8083,
+   "0x4f776e61626c653a2063616c6c6572206973206e6f7420746865206f776e6572",
+   []
+  ],
+  [
+   8152,
+   "0x8be0079c531659141344cd1fd0a4f28419497f9722a3daafe3b4186f6b6457e0",
+   [
+    "OwnershipTransferred(address,address)"
+   ]
+  ],
+  [
+   8328,
+   "0x4d75737420626520696e697469616c697a65642066726f6d2070726f78790000",
+   []
+  ],
+  [
+   8410,
+   "0x405787fa12a823e0f2b7631cc41b3ba8828b3321ca811111fa75cd3aa3bb5ace",
+   []
+  ],
+  [
+   8554,
+   "0x54696d65206d7573742062652067726561746572207468616e207a65726f0000",
+   []
+  ],
+  [
+   10873,
+   "0x584586fa47b456e94edad8f5567d9239a1fa527501e26708b5f1711ce9816c18",
+   [
+    "Unlocked(address,uint256,uint256,string,uint256)"
+   ]
+  ],
+  [
+   12456,
+   "0x52656c656173652074696d6520697320696e2074686520706173740000000000",
+   []
+  ],
+  [
+   13212,
+   "0x546f6f206d616e79206c6f636b7320666f72207468697320696e766573746f72",
+   []
+  ],
+  [
+   13389,
+   "0x347cda0f37df00f3f40414cf3e5c55a80b75fd5ea90e2ce007f18512ebba12da",
+   [
+    "HolderLocked(string,uint256,uint256,string,uint256)"
+   ]
+  ],
+  [
+   15044,
+   "0x4f776e61626c653a2063616c6c6572206973206e6f7420746865206f776e6572",
+   []
+  ],
+  [
+   15927,
+   "0x8c5201cfca58d13c7fd9fa0e6cea07e10a180fac0070fe957aeccb8f5821f7d8",
+   [
+    "InvestorFullyUnlocked(string)"
+   ]
+  ],
+  [
+   16228,
+   "0x405787fa12a823e0f2b7631cc41b3ba8828b3321ca811111fa75cd3aa3bb5ace",
+   []
+  ],
+  [
+   16299,
+   "0x405787fa12a823e0f2b7631cc41b3ba8828b3321ca811111fa75cd3aa3bb5ace",
+   []
+  ],
+  [
+   16390,
+   "0x536166654d6174683a206164646974696f6e206f766572666c6f770000000000",
+   []
+  ],
+  [
+   16487,
+   "0x536166654d6174683a207375627472616374696f6e206f766572666c6f770000",
+   []
+  ],
+  [
+   16891,
+   "0x834432558d4326f7ec4ea0484ec299884a89bf1b5929d514717cc766111f94cf",
+   [
+    "Locked(address,uint256,uint256,string,uint256)"
+   ]
+  ],
+  [
+   17156,
+   "0x8be0079c531659141344cd1fd0a4f28419497f9722a3daafe3b4186f6b6457e0",
+   [
+    "OwnershipTransferred(address,address)"
+   ]
+  ],
+  [
+   17267,
+   "0x8be0079c531659141344cd1fd0a4f28419497f9722a3daafe3b4186f6b6457e0",
+   [
+    "OwnershipTransferred(address,address)"
+   ]
+  ]
+ ],
+ "storage": [
+  {
+   "slot": "0000",
+   "offset": 0,
+   "type": "address",
+   "reads": [
+    "8129fc1c"
+   ],
+   "writes": []
+  },
+  {
+   "slot": "0001",
+   "offset": 0,
+   "type": "uint256",
+   "reads": [
+    "158ef93e",
+    "8129fc1c"
+   ],
+   "writes": []
+  },
+  {
+   "slot": "0001",
+   "offset": 20,
+   "type": "bool",
+   "reads": [
+    "158ef93e",
+    "8129fc1c"
+   ],
+   "writes": [
+    "8129fc1c"
+   ]
+  },
+  {
+   "slot": "0002",
+   "offset": 0,
+   "type": "uint256[]",
+   "reads": [
+    "0d8e6e2c"
+   ],
+   "writes": [
+    "8129fc1c"
+   ]
+  },
+  {
+   "slot": "0003",
+   "offset": 0,
+   "type": "address",
+   "reads": [
+    "715018a6",
+    "8da5cb5b",
+    "8f32d59b",
+    "ce606ee0",
+    "f2fde38b"
+   ],
+   "writes": [
+    "715018a6",
+    "8129fc1c",
+    "f2fde38b"
+   ]
+  },
+  {
+   "slot": "0004",
+   "offset": 0,
+   "type": "mapping(uint256 => address)",
+   "reads": [
+    "082af7c0",
+    "0e5324be",
+    "14b8333c",
+    "429a172d",
+    "8bfcc2f1",
+    "8db5998b",
+    "a26ec138",
+    "ab90cc87",
+    "b2520a7c",
+    "bfa56a96",
+    "c0a0bde8",
+    "c708789f",
+    "c958fc0a",
+    "df034586",
+    "fda6260f"
+   ],
+   "writes": [
+    "082af7c0"
+   ]
+  },
+  {
+   "slot": "0005",
+   "offset": 0,
+   "type": "mapping(string => mapping(uint256 => string))",
+   "reads": [
+    "429a172d",
+    "8bfcc2f1",
+    "8db5998b",
+    "8e7b50cd",
+    "a26ec138",
+    "ab90cc87",
+    "b2520a7c",
+    "bfa56a96",
+    "c0a0bde8",
+    "c708789f",
+    "c958fc0a",
+    "ee07ff03"
+   ],
+   "writes": [
+    "a26ec138",
+    "c0a0bde8",
+    "c958fc0a"
+   ]
+  },
+  {
+   "slot": "0006",
+   "offset": 0,
+   "type": "mapping(string => uint256)",
+   "reads": [
+    "429a172d",
+    "540dcbf8",
+    "8bfcc2f1",
+    "8db5998b",
+    "8e7b50cd",
+    "ab90cc87",
+    "b2520a7c",
+    "c0a0bde8",
+    "c708789f",
+    "df034586",
+    "e59c267d",
+    "ee07ff03"
+   ],
+   "writes": [
+    "a26ec138",
+    "c958fc0a"
+   ]
+  },
+  {
+   "slot": "0007",
+   "offset": 0,
+   "type": "mapping(string => bool)",
+   "reads": [
+    "14b8333c",
+    "39b459c3",
+    "8db5998b",
+    "ab90cc87",
+    "c708789f",
+    "fda6260f"
+   ],
+   "writes": [
+    "14b8333c",
+    "fda6260f"
+   ]
+  },
+  {
+   "slot": "5acf",
+   "offset": 0,
+   "type": "uint256",
+   "reads": [],
+   "writes": [
+    "8129fc1c"
+   ]
+  }
+ ]
+}

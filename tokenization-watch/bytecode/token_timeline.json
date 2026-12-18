@@ -1,0 +1,254 @@
+[
+ [
+  13058485,
+  "TargetSet",
+  "0x86fe121513e261f88e0632dbbd759aa6af5ee534",
+  ""
+ ],
+ [
+  13058486,
+  "OwnershipTransferred",
+  "0x0000000000000000000000000000000000000000 -> 0xd69fefe5df62373dcbde3e1f9625cf334a2dae78",
+  ""
+ ],
+ [
+  13058630,
+  "DSServiceSet",
+  "REGISTRY_SERVICE -> 0xe13754c2b015fb78547c5c5272e5da058458eecc",
+  ""
+ ],
+ [
+  13058636,
+  "DSServiceSet",
+  "TOKEN_ISSUER -> 0x1dc0cdc502d95048abff551fecbe8d53ca5df585",
+  ""
+ ],
+ [
+  13058639,
+  "DSServiceSet",
+  "WALLET_REGISTRAR -> 0x2e53d0f6a85e342ae2eaf8680c6af070f4647822",
+  ""
+ ],
+ [
+  13058640,
+  "DSServiceSet",
+  "TRANSACTION_RELAYER -> 0xb0c9b5d4bcd8b97fff857f0f3a1b8167d2b4290a",
+  ""
+ ],
+ [
+  13058676,
+  "DSServiceSet",
+  "OMNIBUS_TBE_CONTROLLER -> 0x554bf70a929ed2bd5461a168a52a6d5141072a90",
+  ""
+ ],
+ [
+  13058698,
+  "DSServiceSet",
+  "TRUST_SERVICE -> 0x55650d436b06f1ee2453ed9ea51d44b4098b794f",
+  ""
+ ],
+ [
+  13058699,
+  "DSServiceSet",
+  "COMPLIANCE_SERVICE -> 0x3535dd2e7bb981fca0a649d2d0ec8dfbdb229b89",
+  ""
+ ],
+ [
+  13058703,
+  "DSServiceSet",
+  "COMPLIANCE_CONFIGURATION_SERVICE -> 0xf2cb6c8bba799969c5ee037eb02537456b9782d6",
+  ""
+ ],
+ [
+  13058705,
+  "DSServiceSet",
+  "WALLET_MANAGER -> 0x2ad8de90835e76764fee3047df644681d7835d6c",
+  ""
+ ],
+ [
+  13058712,
+  "DSServiceSet",
+  "LOCK_MANAGER -> 0x2f46ca57660b506a72b2827a73690cc93832bd08",
+  ""
+ ],
+ [
+  13058894,
+  "OwnershipTransferred",
+  "0xd69fefe5df62373dcbde3e1f9625cf334a2dae78 -> 0xb053389939e0631133fc4aefd34b485ca5ff2b65",
+  ""
+ ],
+ [
+  13058895,
+  "ProxyOwnerSet",
+  "0xb053389939e0631133fc4aefd34b485ca5ff2b65",
+  ""
+ ],
+ [
+  13346904,
+  "transfer by holder 0x4E6710AF",
+  "status=ok reason=None result=success",
+  "0xf25353802c"
+ ],
+ [
+  13359778,
+  "OmnibusTBETransfer",
+  "",
+  ""
+ ],
+ [
+  13387037,
+  "transfer by holder 0x7409D024",
+  "status=ok reason=None result=success",
+  "0x798c235529"
+ ],
+ [
+  13449274,
+  "transfer by holder 0xf0B99253",
+  "status=ok reason=None result=success",
+  "0x9e102f125e"
+ ],
+ [
+  13722448,
+  "transfer by holder 0x4E6710AF",
+  "status=ok reason=None result=success",
+  "0xaad8b41923"
+ ],
+ [
+  15274841,
+  "transfer by holder 0x4E65BD41",
+  "status=ok reason=None result=success",
+  "0x03b0b1adc9"
+ ],
+ [
+  15278285,
+  "DSServiceSet",
+  "TOKEN_REALLOCATOR -> 0x6b04967de7224ca6d5273b7bfdedaf022a70da8a",
+  ""
+ ],
+ [
+  15956380,
+  "transfer by holder 0xab81CC2a",
+  "status=ok reason=None result=success",
+  "0xcba0945290"
+ ],
+ [
+  16135800,
+  "transfer by holder 0x57f814B2",
+  "status=ok reason=None result=success",
+  "0x82582b9f5a"
+ ],
+ [
+  16270955,
+  "TargetSet",
+  "0xc65f092b5954b10ef1b9f97b4074eefd722a125a",
+  ""
+ ],
+ [
+  16299836,
+  "TargetSet",
+  "0xeb9b9d0af960e9ba579f624cbee86856bb1d7e90",
+  ""
+ ],
+ [
+  16327390,
+  "transfer by holder 0xfe3fC5C8",
+  "status=ok reason=None result=success",
+  "0x91ce31d730"
+ ],
+ [
+  17465843,
+  "transfer by holder 0xbD52159F",
+  "status=ok reason=None result=success",
+  "0xdf38fe1ce7"
+ ],
+ [
+  19136575,
+  "transfer by holder 0xfbc7374D",
+  "status=ok reason=None result=success",
+  "0x9943f62f22"
+ ],
+ [
+  19866254,
+  "transfer by holder 0x032280f9",
+  "status=ok reason=None result=success",
+  "0x75243ab335"
+ ],
+ [
+  19870165,
+  "transfer by holder 0xaf301196",
+  "status=ok reason=None result=success",
+  "0x79e3fd8b9e"
+ ],
+ [
+  20028038,
+  "transfer by holder 0x7173504b",
+  "status=ok reason=None result=success",
+  "0x3ed5b30e7b"
+ ],
+ [
+  20129839,
+  "transfer by holder 0x399fc651",
+  "status=error reason={'raw': '0x'} result=Reverted",
+  "0xa42b6ea8e2"
+ ],
+ [
+  21620148,
+  "transfer by holder 0xE328A05a",
+  "status=ok reason=None result=success",
+  "0xab30d16b52"
+ ],
+ [
+  21790123,
+  "transfer by holder 0x0962E5E4",
+  "status=error reason={'raw': '0x08c379a00000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000d546f6b656e73204c6f636b656400000000000000000000000000000000000000'} result=Reverted",
+  "0xc40d394189"
+ ],
+ [
+  21820290,
+  "transfer by holder 0x417068A2",
+  "status=ok reason=None result=success",
+  "0x97d8247021"
+ ],
+ [
+  22006716,
+  "transfer by holder 0x032280f9",
+  "status=ok reason=None result=success",
+  "0x9a3bbcf0a7"
+ ],
+ [
+  26228089,
+  "transfer by holder 0x43197686",
+  "status=ok reason=None result=success",
+  "0x04323925cc"
+ ],
+ [
+  26228177,
+  "transfer by holder 0x43197686",
+  "status=ok reason=None result=success",
+  "0xa5d9c0e231"
+ ],
+ [
+  26589325,
+  "Pause",
+  "",
+  "0x6f66bf6d67"
+ ],
+ [
+  26593411,
+  "DSServiceSet",
+  "TRANSACTION_RELAYER -> 0x0000000000000000000000000000000000000000",
+  "0xf1c8d824f9"
+ ],
+ [
+  26594004,
+  "DSServiceSet",
+  "TRANSACTION_RELAYER -> 0x1401a58c0a85cf4c19de8034d024fdef005aa06a",
+  "0x1d420d557b"
+ ],
+ [
+  26602436,
+  "Unpause",
+  "",
+  "0x9a1922c847"
+ ]
+]
