@@ -7,7 +7,7 @@ WITH wm AS (
   WHERE NOT is_zero AND NOT is_contract AND NOT is_bot_3sigma
   GROUP BY 1, 2),
 ends AS (SELECT DISTINCT m AS window_end FROM wm)
-SELECT 'v1_exchange' AS contract_group, k AS window_months,
+SELECT 'uniswap_v1_exchange' AS contract_group, k AS window_months,
   DATE_SUB(e.window_end, INTERVAL k - 1 MONTH) AS window_start, e.window_end,
   COUNT(DISTINCT wm.wallet) AS wallets,
   COUNT(DISTINCT IF(wm.u, wm.wallet, NULL)) AS wallets_unlimited,
