@@ -1,5 +1,7 @@
 # DexResearch
 
+[Rolling three-month approval quadrants and first approvals](docs/rolling_quadrants.md) · [CSV](datasets/analysis/rolling_quadrants.csv)
+
 Quantifying the cost and behavior of ERC-20 `approve()` across DEX swaps and
 lending protocols on Ethereum mainnet, Nov 2025 – Feb 2026. See
 [`Research Plan.pdf`](./Research%20Plan.pdf) for scope and
